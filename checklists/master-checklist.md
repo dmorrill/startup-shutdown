@@ -1,0 +1,84 @@
+# Master checklist
+
+Every step from every playbook, in order. Copy this into your records issue and tick as you go.
+
+## 1. Decide and board approval
+- [ ] Path chosen (**Professional check**)
+- [ ] Board consent drafted by a lawyer
+- [ ] Director conflicts disclosed, if any
+- [ ] Board consent signed and filed in the folder
+
+## 2. Stockholder approval
+- [ ] Required votes worked out (**Professional check**)
+- [ ] Tracker built, one row per signer
+- [ ] Personal email sent to investors
+- [ ] Envelopes checked and sent
+- [ ] Required majorities signed
+
+## 3. Investor communications
+- [ ] Decision email sent
+- [ ] Signature request email sent
+- [ ] "We are closed" email sent
+
+## 4. Asset or IP sale (if any)
+- [ ] Buyer settled
+- [ ] Fairness confirmed (**Professional check**)
+- [ ] Agreement signed
+- [ ] Payment landed; sale closed
+
+## 5. Customers
+- [ ] Dates set: last day, data request deadline, deletion date
+- [ ] Notice sent (paying and non-paying versions)
+- [ ] Refunds issued and checked
+- [ ] Data copies sent
+- [ ] Terms and privacy policy updated
+- [ ] Data deleted, including vendor copies
+
+## 6. Product
+- [ ] Sign-ups stopped everywhere
+- [ ] Ads paused
+- [ ] Automatic messages switched off
+- [ ] Closing notice live
+- [ ] Apps removed or transferred
+
+## 7. Vendors
+- [ ] Inventory built
+- [ ] Handoff request sent for others' logins
+- [ ] Each vendor exported and cancelled
+- [ ] Saved cards removed; company cards closed
+
+## 8. People and payroll
+- [ ] Last pay date set
+- [ ] Final payroll run
+- [ ] 401(k) ended (**Professional check**)
+- [ ] Benefits ended
+- [ ] State payroll accounts closed
+- [ ] Year-end payroll filings (**Professional check**)
+
+## 9. Banking
+- [ ] Funds moved to the paying account
+- [ ] Processor payouts redirected
+- [ ] Banker told
+- [ ] Processor records exported; processor closed
+
+## 10. Distributions
+- [ ] Amounts calculated (**Professional check**)
+- [ ] Tax forms collected
+- [ ] Wires sent and confirmed
+- [ ] 1099-DIVs issued (**Professional check**)
+- [ ] Reserve released
+
+## 11. Dissolution
+- [ ] Annual report and franchise tax current (**Professional check**)
+- [ ] Certificate of dissolution filed
+- [ ] Form 966 filed (**Professional check**)
+- [ ] Creditors notified (**Professional check**)
+- [ ] Other states withdrawn; registered agent ended
+
+## 12. Final returns and records
+- [ ] Final returns filed (**Professional check**)
+- [ ] Contractor 1099s
+- [ ] Tax ID closed
+- [ ] Records have a home
+- [ ] Insurance after closing checked
+- [ ] Last bank account closed

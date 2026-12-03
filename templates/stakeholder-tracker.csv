@@ -1,0 +1,2 @@
+holder,class,share_of_vote,signer_name,signer_email,personal_email_sent,envelope_sent,signed_date,tax_form,tax_form_received
+Example Fund LP,Preferred,<PERCENT>,<SIGNER>,<EMAIL>,<DATE>,<DATE>,<DATE>,W-9,<DATE>
