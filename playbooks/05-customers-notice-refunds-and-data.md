@@ -1,0 +1,34 @@
+# 5. Customers: notice, refunds and data
+
+## Goal
+Every customer knows when service ends, paying customers get fair refunds, everyone can get a copy of their data, and the data is deleted on the date you said.
+
+## Before you start
+- You have decided whether service ends or continues under a new owner.
+- You have set `<LAST_DAY_OF_SERVICE>`, `<DATA_REQUEST_DEADLINE>` and `<DATA_DELETION_DATE>`.
+
+## Steps
+1. **Agent:** split customers into two groups: paying customers, and everyone else.
+2. **Agent:** draft the notice from [templates/customer-notice.md](../templates/customer-notice.md): a refund line for paying customers only, a plain closing note for everyone else, a support address, and an alternative product if you have one in mind.
+3. **Agent:** check the email service's sending limits before the send. Send the notice before downgrading that service.
+4. **Founder:** send the notice.
+5. **Founder:** billing: pause collection, refund prepaid time, and cancel subscriptions only after access ends.
+6. **Agent:** handle data-copy requests with [templates/data-copy-email.md](../templates/data-copy-email.md). Links to copies expire no later than the deletion date.
+7. **Agent:** list every place customer data lives: the database, storage buckets, search indexes, email contact lists, error logs, backups, and vendors (recording, transcription, AI, analytics and cloud providers).
+8. **Founder:** run [checklists/before-deleting-customer-data.md](../checklists/before-deleting-customer-data.md), then delete on the announced date.
+9. **Agent:** update the terms and privacy policy to match.
+
+## Done when
+Refunds have cleared and all customer data, including vendor copies, is deleted.
+
+## Records to keep
+- The notice as sent, with counts (not names).
+- The refund list and the processor's confirmation.
+- Proof of deletion from each system.
+- A completed-step record for each.
+
+## What went wrong for us
+- Cancelling a subscription can cut off access at once. Refund first, cancel later.
+- Only paying customers need to hear about refunds.
+- The processor wanted a separate approval for each refund. Check the refund list, not the approval screen.
+- Deleting database rows doesn't delete the data. List every other copy too: storage buckets, search indexes, email contact lists, error logs and backups.
