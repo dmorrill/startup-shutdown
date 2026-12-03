@@ -1,2 +1,2 @@
-vendor,what_it_does,monthly_cost,renewal_date,login_owner,depends_on_it,decision,cancel_date,exports_needed,status
-Example Hosting Co,Hosts the web app,<AMOUNT>,<DATE>,<ROLE>,Web app,Keep to end,<DATE>,Server logs,Open
+vendor,what_it_does,billing_type,monthly_cost,renewal_date,login_owner,depends_on_it,decision,cancel_date,exports_needed,status
+Example Hosting Co,Hosts the web app,Usage,<AMOUNT>,<DATE>,<ROLE>,Web app,Cancel the day data is deleted,<DATE>,Server logs,Open

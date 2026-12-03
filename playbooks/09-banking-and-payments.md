@@ -9,8 +9,8 @@ Money sits in one account ready to pay out, nothing is left that can still debit
 ## Steps
 1. **Founder:** move funds to the account that will pay distributions.
 2. **Founder:** point payment processor payouts at it.
-3. **Agent:** draft a heads-up to the banker about upcoming wires with [templates/banker-heads-up.md](../templates/banker-heads-up.md).
-4. **Agent:** export customer and payment records from the processor.
+3. **Agent:** draft a heads-up to the banker about upcoming wires with [templates/banker-heads-up.md](../templates/banker-heads-up.md). Ask three things: the daily limit for several wires on one day, how wire verification works (an automated check may ask for a debit card the company does not have, so set it up in advance), and whether they need the board resolution.
+4. **Agent:** draw the processor balance to zero, and export customer and payment records **before** customer data is deleted.
 5. **Founder:** close the processor after refunds clear and the balance is zero.
 6. **Founder:** run [checklists/before-closing-the-bank-account.md](../checklists/before-closing-the-bank-account.md), then close other accounts. Close the paying account last.
 
@@ -22,4 +22,5 @@ Only the paying account remains, and it closes after the last distribution and t
 - Closure confirmations.
 
 ## What went wrong for us
-<!-- Add lessons here as they come up. -->
+- Paying the company card from the old bank account meant that account had to stay open until the card payment debit cleared. Close accounts only after every pending debit (card payment, processor refunds) has cleared.
+- Card rewards could not be moved to a personal account. Use them as a statement credit before closing the card.

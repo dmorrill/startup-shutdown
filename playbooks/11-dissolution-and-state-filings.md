@@ -7,12 +7,13 @@ The company is formally dissolved and has left every state it registered in.
 - Board and stockholder approvals are signed.
 
 ## Steps
-1. **Professional check:** bring the state annual report and franchise tax current.
-2. **Founder:** file the certificate of dissolution in the state of incorporation.
-3. **Professional check:** file Form 966 with the IRS after the dissolution decision.
-4. **Professional check:** notify known creditors as state law allows.
-5. **Agent:** list every other state the company registered in.
-6. **Founder:** withdraw from each, and replace or end the registered agent.
+1. **Professional check:** bring the state annual report and franchise tax current. In Delaware the final annual report can be filed marked as dissolving, with an expected termination date, and the alternative method of calculating franchise tax may lower the bill a lot.
+2. **Founder:** file the certificate of dissolution in the state of incorporation. Check that the addresses on the annual report and the certificate match. If you are finishing in the calendar year, file early in December: state offices slow down at year end, and the certificate has to be accepted before December 31.
+3. **Professional check:** file Form 966 with the IRS within 30 days of the dissolution decision.
+4. **Founder:** give the IRS and each state a new mailing address that will outlive the company (Form 8822-B for the IRS). A virtual mailbox may need USPS Form 1583 signed before it can receive mail.
+5. **Professional check:** notify known creditors as state law allows.
+6. **Agent:** list every other state the company registered in.
+7. **Founder:** withdraw from each, and replace or end the registered agent.
 
 ## Done when
 The state has accepted the certificate and every withdrawal is filed.
@@ -23,4 +24,5 @@ The state has accepted the certificate and every withdrawal is filed.
 - Each withdrawal.
 
 ## What went wrong for us
-<!-- Add lessons here as they come up. -->
+- The dissolution fee was charged when the state processed the filing, not when it was submitted. Leave room for it in the reserve.
+- The new mailing address could not receive mail until the mailbox paperwork was done. Do it before you need it.
