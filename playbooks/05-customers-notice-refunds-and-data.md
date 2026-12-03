@@ -8,13 +8,14 @@ Every customer knows when service ends, paying customers get fair refunds, every
 - You have set `<LAST_DAY_OF_SERVICE>`, `<DATA_REQUEST_DEADLINE>` and `<DATA_DELETION_DATE>`.
 
 ## Steps
-1. **Agent:** split customers into two groups: paying customers, and everyone else.
+1. **Agent:** count and split the audience before writing anything: paying customers, people with data in the product, and everyone else. Each group gets a different message.
+   - A clean plan that worked: one last day of service for everyone, sign-ups stopped the next day, a fixed window where people can only download or delete their data, then deletion with no backups kept. Name an alternative product people can move to.
 2. **Agent:** draft the notice from [templates/customer-notice.md](../templates/customer-notice.md): a refund line for paying customers only, a plain closing note for everyone else, a support address, and an alternative product if you have one in mind.
-3. **Agent:** check the email service's sending limits before the send. Send the notice before downgrading that service.
+3. **Agent:** check the email service's sending limits, its contact cap and its cancel or renewal date, and make sure all three cover the notice send. Send the notice before downgrading that service.
 4. **Founder:** send the notice.
-5. **Founder:** billing: pause collection, refund prepaid time, and cancel subscriptions only after access ends.
+5. **Founder:** billing: pause collection on every subscription, refund only the latest payment of recent payers (or whatever rule you choose, applied the same to everyone), and cancel subscriptions only after access ends.
 6. **Agent:** handle data-copy requests with [templates/data-copy-email.md](../templates/data-copy-email.md). Links to copies expire no later than the deletion date.
-7. **Agent:** list every place customer data lives: the database, storage buckets, search indexes, email contact lists, error logs, backups, and vendors (recording, transcription, AI, analytics and cloud providers).
+7. **Agent:** list every place customer data lives: the database, old full-database backups in object storage, snapshots, copies on laptops, storage buckets, search indexes, email contact lists, error logs, backups, and vendors (recording, transcription, AI, analytics and cloud providers).
 8. **Founder:** run [checklists/before-deleting-customer-data.md](../checklists/before-deleting-customer-data.md), then delete on the announced date.
 9. **Agent:** update the terms and privacy policy to match.
 
@@ -32,3 +33,6 @@ Refunds have cleared and all customer data, including vendor copies, is deleted.
 - Only paying customers need to hear about refunds.
 - The processor wanted a separate approval for each refund. Check the refund list, not the approval screen.
 - Deleting database rows doesn't delete the data. List every other copy too: storage buckets, search indexes, email contact lists, error logs and backups.
+- Refunds can be larger than the balance held by the payment processor. The processor then pulls the difference from the linked bank account, so keep that account open until the debit clears.
+- The processor's approval links for refunds kept looping when an agent drove them. Doing the refunds by hand in the processor's dashboard was faster.
+- Old full-database backups sat in object storage long after anyone remembered them. Delete them on the founder's yes and record it.

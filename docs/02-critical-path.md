@@ -25,4 +25,22 @@ The order that worked. Steps on the same line of the "Can run alongside" column 
 - `<DATA_DELETION_DATE>`
 - `<LAST_PAY_DATE>`
 - `<DISSOLUTION_FILING_DATE>`
+- `<VENDOR_CUTOFF_DATE>` (every usage-billed or auto-renewing service cancelled, capped or moved by this date)
 - `<DISTRIBUTION_DATE>`
+- `<RESERVE_PAYOUT_DATE>` (before December 31 if you are finishing in the calendar year)
+
+## A 30-day version, starting December 1
+
+This is roughly how a small company with agents did it. Days are approximate.
+
+| When | What happens |
+|---|---|
+| Days 1 to 3 | Board decides. Investors get a personal email. Stockholder consents go out. Asset sale signed, if any. Vendor inventory built. Dissolution filed with the state. |
+| Days 3 to 5 | Customers told; one last day of service for everyone; sign-ups stop the next day. Refunds to paying customers. Investor tax-form envelopes go out with a due date. Outside services that nothing depends on are cancelled. |
+| Days 5 to 10 | The product is taken down to a download-or-delete page. Final payroll run. Payment processor drawn to zero and its records exported. Company cards paid in full. |
+| Day 10 | Customer data deleted, including vendor copies. The remaining infrastructure is cancelled or moved the same day. |
+| Days 10 to 12 | Distribution wires, after every tax form is in and the banker is told. |
+| Days 12 to 28 | Final card bill paid and cards closed. Payroll provider and retirement plan closed. Remaining state withdrawals. Books closed for the year. |
+| Days 28 to 30 | Reserve paid out once the last bills are known. Processor and the paying bank account closed after the last debits clear. |
+
+After year end: final returns, 1099-DIVs and the letter closing the tax ID.

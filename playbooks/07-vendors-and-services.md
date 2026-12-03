@@ -1,26 +1,64 @@
 # 7. Vendors and services
 
 ## Goal
-Every paid service is cut or moved, nothing renews unexpectedly, and nothing you need later is lost.
+Every paid service is cut or moved, nothing renews or bills by usage after the payout, and nothing you need later is lost.
+
+This is one of the most important playbooks. Every bill that can still arrive after the investors are paid is money you have to hold back, and the reserve you hold back is money that cannot go out before year end. The faster vendors are cut, the smaller the reserve.
 
 ## Before you start
-- Statements and receipts for the last 12 months.
+- Card statements, bank statements and receipts for the last 12 months.
+- Admin access to the email account that receives receipts.
 
 ## Steps
-1. **Agent:** build the inventory with [templates/vendor-inventory.csv](../templates/vendor-inventory.csv) from card statements, receipts and accounting: what it does, monthly cost, renewal date, who owns the login, what depends on it, keep or cut. Prompt: [prompts/vendor-audit.md](../prompts/vendor-audit.md).
-2. **Founder:** cut the biggest costs first, then whatever nothing depends on.
-3. **Founder:** keep until the end: accounting, payroll, email, password manager, cloud drive. Close outside services first, and keep a locked core of the product (database, file storage, email sending, payments) running until data copies and deletion are done.
-4. **Agent:** draft one handoff request to anyone who departed and still owns logins or billing.
-5. **Agent:** before each cancellation, list what to export: receipts, records, data.
-6. **Founder:** remove saved cards from vendors, then close company cards.
+
+### Find every vendor
+1. **Agent:** build the inventory with [templates/vendor-inventory.csv](../templates/vendor-inventory.csv). Prompt: [prompts/vendor-audit.md](../prompts/vendor-audit.md). Combine at least four sources, because each one misses something:
+   - card and bank statements (the accounting tool's bank feed can stop updating weeks before you notice, so check its last date);
+   - receipts in every company mailbox, including departed people's;
+   - payment processor debits and bank direct debits (small services billed straight to the bank account rarely send receipts);
+   - the accounting tool's vendor list, and a year of history for anything billed yearly.
+2. **Agent:** for each row, record how it bills: flat monthly, per seat, yearly, or by usage. Record the next renewal date and the login that owns it.
+3. **Agent:** flag personal subscriptions that ended up on a company card. They are the founder's to move or cancel, not the company's.
+
+### Sort into three groups
+4. **Agent:** propose a group for each row:
+   - **Cancel now:** nothing depends on it.
+   - **Cancel the day data is deleted:** hosting, database, storage, email sending, error tracking, transcription or AI APIs, and anything else that still holds or processes customer data. These wait for the deletion, then go the same day.
+   - **Keep until the wind-down is done:** accounting, payroll, e-signature, the mail-forwarding service, insurance until its end date, the email and document workspace, the password manager.
+5. **Founder:** approve the groups. A voice or chat "yes" covering a named list is enough for the agent to work through it.
+
+### Get ahead of usage and renewals
+6. **Agent:** list every service that bills by usage (cloud, hosting, CI minutes, email sending, error tracking, API calls) and every renewal that falls before year end. Put the dates on the founder's calendar.
+7. **Founder:** for usage-billed services you must keep a little longer, set a spending cap or drop to the free plan now, so a surprise bill cannot arrive after the payout.
+8. **Founder:** turn off auto-renew on yearly plans now, even if the renewal is months away. Yearly plans are the easiest to forget.
+
+### Cancel
+9. **Agent:** before each cancellation, check whether a cancellation was already sent (search sent mail and the vendor's account), and list what to export first: receipts, records, data.
+10. **Agent:** draft one handoff request to anyone who departed and still owns logins or billing. Find out who holds each login early; a login on an old company domain may not be able to receive the sign-in code any more.
+11. **Founder:** cancel, or tell the agent to. Cancel add-ons and extra seats separately: cancelling the main plan may leave them billing, and removing a user does not always stop that user's seat charge.
+12. **Founder:** for insurance, cancel through the broker or account manager you last dealt with. Ask in writing for the end date, any refund of unused premium, and confirmation that no other policies (such as directors and officers or cyber) are active.
+13. **Founder:** keep the mail-forwarding service until the IRS and the states have the new mailing address. Move to a cheaper mailbox first if the current one is expensive, then change the address with each agency, then cancel.
+
+### Close the cards
+14. **Founder:** pay company cards in full early, so the reserve is based on real numbers. Use any card rewards as a statement credit; they usually cannot move to a personal account.
+15. **Founder:** after the last vendor is cut, wait for the final statement, pay it, then remove saved cards from vendors and close the cards.
+
+### The email and document workspace
+16. **Founder:** keep the company's email and document workspace as the home for records. Cut it down to the seats you need.
+17. **Agent:** before any user is deleted, run [checklists/before-deleting-a-workspace-user.md](../checklists/before-deleting-a-workspace-user.md).
 
 ## Done when
-Every row in the inventory is marked cancelled or kept until a named date.
+Every row in the inventory is marked cancelled, capped, or kept until a named date, and no usage-billed service can bill after the payout.
 
 ## Records to keep
 - The inventory.
 - Each cancellation confirmation.
+- A completed-step record for each group of cancellations.
 
 ## What went wrong for us
 - Many accounts sat under a co-founder's or ex-employee's login. Ask for all of them in one request, early.
 - The biggest costs were forgotten ones: CI overage, a legacy cloud account, a platform minimum fee.
+- The accounting tool's card feed had stopped updating weeks earlier, so the books understated what was on the card. Read the vendor list from mail receipts and statements too.
+- Personal subscriptions had crept onto the company cards.
+- Add-ons and extra seats kept billing after the main plan was cancelled.
+- Yearly plans (security reviews, cap table tools, domains) were invisible in a month of statements. Look back a full year.

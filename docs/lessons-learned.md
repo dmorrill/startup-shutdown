@@ -2,10 +2,18 @@
 
 General lessons from a real shutdown. Each phase's playbook has its own "What went wrong for us" section; the ones here apply across phases.
 
+## Timing
+
+- **Investors often want the company finished before December 31,** so they can take the loss in that tax year. About 30 days is realistic for a small company with agents. See [docs/00-start-here.md](./00-start-here.md).
+- **Every bill that can arrive after the payout is money you must hold back.** Cancel or cap usage-billed and auto-renewing services early, and the reserve can be small and paid out before year end.
+- **State offices slow down in December.** File the dissolution early in the month.
+- **Holidays empty the last two weeks of December.** Do anything that needs a founder at a desk before then.
+
 ## Approvals and signing
 
 - **Email investors yourself before their signature envelopes arrive.** A surprise envelope reads badly.
 - **Type every date in an envelope as fixed text.** A date that fills in later, or is left blank, can force a resend to everyone.
+- **Put a fillable tax form inside the signature envelope** instead of asking investors to upload one.
 - **Settle who the buyer is before drafting a sale agreement** (the founder personally or a new company). Changing it means new copies and new signatures, and every superseded copy has to be voided.
 
 ## Money
@@ -15,6 +23,8 @@ General lessons from a real shutdown. Each phase's playbook has its own "What we
 - **Tell your banker before large outgoing wires,** or they may be held.
 - **Close the bank account last,** after any refund or chargeback can no longer pull money from it.
 - **The largest costs are often forgotten ones:** CI overage, a legacy cloud account, a platform minimum fee.
+- **Pay company cards in full early,** so the reserve is based on real numbers, then take one final bill after the vendor cuts.
+- **Refunds can exceed the processor balance;** the processor then debits the bank account. Keep it open until that clears.
 
 ## Customers
 
@@ -34,6 +44,9 @@ General lessons from a real shutdown. Each phase's playbook has its own "What we
 - **Close outside services first, and keep a locked core running** (database, file storage, email, payments) until customers' data copies and the deletion are done.
 - **Many vendor accounts sit under a co-founder's or ex-employee's login.** Send one handoff request covering all of them, early.
 - **A last payroll period that runs past the last day of work causes trouble.** Set the last pay date first.
+- **Check whether a cancellation was already sent** before sending another.
+- **Add-ons and extra seats can keep billing** after the main plan is cancelled, and deleting a user does not always stop their seat charge.
+- **Keep the email and document workspace** as the records home, and save a user's mail before deleting them.
 
 ## Records
 

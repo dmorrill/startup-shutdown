@@ -42,14 +42,17 @@ Every step from every playbook, in order. Copy this into your records issue and 
 - [ ] Apps removed or transferred
 
 ## 7. Vendors
-- [ ] Inventory built
+- [ ] Inventory built from statements, receipts, bank debits and a year of history
+- [ ] Usage-billed services capped or on free plans; yearly auto-renews turned off
 - [ ] Handoff request sent for others' logins
 - [ ] Each vendor exported and cancelled
+- [ ] Cards paid in full early; final bill paid after the cuts
+- [ ] Workspace users deleted only after [the checklist](./before-deleting-a-workspace-user.md)
 - [ ] Saved cards removed; company cards closed
 
 ## 8. People and payroll
 - [ ] Last pay date set
-- [ ] Final payroll run
+- [ ] Final payroll run; future scheduled payrolls skipped
 - [ ] 401(k) ended (**Professional check**)
 - [ ] Benefits ended
 - [ ] State payroll accounts closed
@@ -70,7 +73,8 @@ Every step from every playbook, in order. Copy this into your records issue and 
 
 ## 11. Dissolution
 - [ ] Annual report and franchise tax current (**Professional check**)
-- [ ] Certificate of dissolution filed
+- [ ] Certificate of dissolution filed (early December if finishing in the year)
+- [ ] New mailing address given to the IRS and states
 - [ ] Form 966 filed (**Professional check**)
 - [ ] Creditors notified (**Professional check**)
 - [ ] Other states withdrawn; registered agent ended
