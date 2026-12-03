@@ -2,6 +2,8 @@
 
 Use this repo with your agent to shut down your startup.
 
+*Made with [Claude](https://claude.ai). This guide was written with Claude during a real shutdown, and Claude did much of the shutdown's legwork too.*
+
 A practical guide for founders who are closing a company and want their AI agents to do most of the legwork: the research, the drafts, the tracking and the record keeping. The founder still signs, sends, pays and files. The agents make sure nothing is missed and nothing has to be done twice.
 
 > **This is not legal, tax or financial advice.** Read [DISCLAIMER.md](./DISCLAIMER.md) first. Every step that a lawyer or accountant should confirm is marked **Professional check**.
@@ -53,7 +55,7 @@ Placeholders look like `<COMPANY>`, `<DATE>` and `<AMOUNT>`.
 ## How this came about
 
 <!-- One paragraph, written last. No names. -->
-This guide was written during a real shutdown, done by one founder working with AI agents and without outside counsel. Each lesson in it cost something to learn.
+This guide was written during a real shutdown, done by one founder working with AI agents and without outside counsel. The agents were Claude: Claude Duet projects for the conversation, the tasks and the drafts, and Claude Code for changes to the product's code. Claude also wrote this guide from the records as the shutdown went, and kept it current as the process was refined. Each lesson in it cost something to learn. [docs/01-agent-setup.md](./docs/01-agent-setup.md) shows how it was set up and [prompts/claude-setup-examples.md](./prompts/claude-setup-examples.md) has example prompts.
 
 ## Contributing
 

@@ -12,6 +12,35 @@ This is how the work was organised. Copy what is useful.
 - **A tracker sheet** for who has signed what. Template: [templates/stakeholder-tracker.csv](../templates/stakeholder-tracker.csv).
 - **Calendar blocks** for steps that need the founder at a desk, such as signing in to the bank, payroll or government sites.
 
+## Setting it up with Claude
+
+This shutdown ran on two Claude products working together. Any capable agent setup can follow the same shape; this is the one that was used.
+
+### Claude Duet: the conversation, the tasks and the drafts
+
+- **A channel for the shutdown.** One Claude Duet channel holds the whole subject. You talk to it the way you'd text a chief of staff: by voice or text, from your phone, whenever something comes up. It acts as the coordinator.
+- **A thread for each piece of longer work.** When you ask for something that takes more than a quick answer (a vendor sweep, a signing package, a reserve calculation), the channel starts a thread for it. The thread does the work and reports back with the result or the one question it needs you to answer.
+- **A Tasks page.** Every task shows where it stands: working, ready for you, waiting on someone, or done. "What needs me?" gets you a short list instead of a status meeting.
+- **Memory for standing rules.** Rules you give once ("don't send estimated numbers to anyone outside the company", "every document goes into the shutdown folder as a PDF") are kept in your own words and passed to every new thread.
+- **Connectors.** Mail, calendar, cloud drive, e-signature, accounting, payroll and payments, so the agent reads the source instead of asking you.
+- **A morning brief and check-ins** that surface what is due and what is waiting on you.
+- **A second channel for side work,** such as this guide, so it doesn't crowd the main one.
+
+Nothing outward happens without your yes: the agent drafts the email, prepares the envelope, fills the cart or lines up the cancellation, and you approve the exact step.
+
+### Claude Code: the product's code
+
+- **A build session on your computer,** opened in the product's repositories. It stops sign-ups, switches off automatic emails, adds the closing notice, builds the download-or-delete page and takes the service down, each on a branch with a pull request you approve.
+- **A session for any job that needs your own machine,** such as a state filing in a browser where you are signed in.
+- **How they talk:** the Claude Duet channel writes the brief and, on your word, passes it to the Claude Code session. The Claude Code session reports back when the pull request is ready. You stay the one who approves the merge and the deploy.
+
+### Records
+
+- **A records issue on GitHub** (or a single shared document) gets one comment per completed step: what, when, and the proof.
+- **One cloud folder** gets a PDF of every document the agents make.
+
+Example prompts for each piece are in [prompts/claude-setup-examples.md](../prompts/claude-setup-examples.md).
+
 ## Connectors worth having
 
 Email, calendar, e-signature, payments, payroll, accounting, cloud drive and GitHub. The more the agent can read directly, the less the founder has to look up.
