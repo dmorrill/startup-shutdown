@@ -48,4 +48,4 @@ A month used to be a scramble. With agents doing the inventory, drafting, tracki
 
 ## Decide what you are keeping, if anything
 
-If the founder or anyone else is buying the product, the code or the brand, decide that before you start. It changes the order of almost everything: what customers are told, which accounts stay open and when the company can close. See [playbooks/04-selling-assets-or-ip.md](../playbooks/04-selling-assets-or-ip.md).
+If the founder or anyone else is buying the product, the code or the brand, decide that before you start. It changes the order of almost everything: what customers are told, which accounts stay open and when the company can close. See [playbooks/04-selling-assets-or-ip.md](../playbooks/04-selling-assets-or-ip.md), and [playbooks/13-founder-keeps-the-product.md](../playbooks/13-founder-keeps-the-product.md) if the founder keeps it.

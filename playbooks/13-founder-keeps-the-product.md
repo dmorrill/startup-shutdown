@@ -1,0 +1,54 @@
+# 13. When the founder keeps the product
+
+## Goal
+If the founder wants to keep using or running the product after the company closes, they buy it properly, move it into their own accounts, and run it at a cost they can afford personally, without taking on the company's customers by accident.
+
+Skip this playbook if nobody is keeping the product.
+
+## Before you start
+- [Playbook 4](./04-selling-assets-or-ip.md) is underway: the founder is the buyer, the conflict is disclosed, and directors who are not the buyer approve the sale.
+- The founder has decided what they actually want to keep: the code, the brand and domains, the app listing, or only a private copy for themselves.
+- The founder has decided whether any customers or customer data come with it. The simplest answer is no.
+
+## Steps
+
+### Buy it
+1. **Founder:** decide who buys: the founder personally, or a company the founder owns. Settle this before anything is drafted, because changing the buyer means new copies and new signatures.
+2. **Professional check:** set a price that can be justified independently. A small, simple price for code that has little resale value is common; what matters is that it is fair, approved and documented.
+3. **Agent:** list exactly what transfers: code repositories, trademarks, domains, app store listings, the developer account, social accounts, design files. List separately what does not transfer, such as customer data and the company's own contracts and liabilities.
+4. **Professional check:** the purchase agreement. Keep it plain. Claims that arose before the transfer usually stay with the company.
+5. **Founder:** sign and pay. The sale closes the day the payment lands in the company account, and that payment becomes part of what is distributed.
+
+### Decide how much keeps running
+6. **Founder:** choose one:
+   - **Scale down, not off:** keep a smaller service running, usually for the founder alone, and switch off the expensive parts.
+   - **Private copy only:** rebuild or run it for yourself, with no customers.
+   - **Off:** keep the code and brand, run nothing.
+   Whichever you choose, the company's customers still get the notice, refunds and data deletion in [playbook 5](./05-customers-notice-refunds-and-data.md). A clean break is simpler than carrying customers over: the founder takes on no one else's data and no one else's support.
+7. **Agent:** price the smaller service. Start from the real monthly bill, then list every line that goes away when features are switched off: meeting bots, transcription, outbound email, AI usage, CI, paid monitoring, extra hosting capacity. Set a target monthly cost the founder is happy to pay out of pocket.
+8. **Build session:** switch off the expensive features in code, behind switches first, then remove the code once nothing depends on it. Check the bill a week later to confirm each cut actually stopped the charge.
+
+### Move it into the founder's accounts
+9. **Agent:** list every account the product runs on and who owns it: hosting, database, domain registrar, DNS, email sending, source control, the app store developer account, error tracking, analytics.
+10. **Founder:** create personal accounts where needed, on the smallest plans that fit the smaller service.
+11. **Build session:** move the service over one piece at a time, testing after each move. Move DNS last, after the new hosting is working.
+12. **Founder:** transfer the domains you want to keep to a registrar account in your own name. Let unused domains lapse rather than paying to renew them.
+13. **Founder:** move the mobile app:
+    - If the app should stay listed, transfer it between developer accounts using the app store's own transfer process. Both accounts must meet the store's requirements, and an organisation account may need a business identity number that a personal account does not.
+    - If only the founder (or a few friends) will use it, take it off the store and distribute it through the store's beta testing service instead. This avoids keeping a public listing, its review obligations and its business requirements.
+14. **Founder:** close the company's own accounts for each service once the move is confirmed, so nothing keeps billing the company.
+
+## Done when
+The sale has closed and the payment landed, the service (if any) runs entirely on the founder's own accounts, and every company account it used to run on is closed.
+
+## Records to keep
+- The signed purchase agreement and proof of payment.
+- The list of what transferred and what did not.
+- The before and after monthly cost.
+- A completed-step record for each account moved and each company account closed.
+
+## What went wrong for us
+- The plan changed several times, from carrying customers over on a paid plan to a clean break where no customer accounts or data move. Decide this early; every later step (notice, refunds, data, terms) depends on it.
+- The buyer changed from a new company to the founder personally. Settle the buyer before anything is drafted.
+- Keeping the public app listing looked likely to need business paperwork the founder would not have as an individual. Private beta distribution sidesteps that question.
+- Expensive features were easy to forget because they ran in the background: meeting bots, transcription, automatic emails, CI minutes. Price the smaller service from the real bill, not from memory.

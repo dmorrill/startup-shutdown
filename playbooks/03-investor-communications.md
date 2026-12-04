@@ -13,7 +13,9 @@ Investors hear every important step from the founder first, with nothing in the 
    2. What to expect: approvals, timing in general terms, tax forms.
    3. The signature request (sent before or with the envelope, never after).
    4. Short progress updates, only when something changes.
-   5. "We are closed," with what tax forms they will receive and when.
+   5. The tax form request, before any money goes out.
+   6. "Distribution sent," on the day of each payment.
+   7. "We are closed," with what tax forms they will receive and when.
 2. **Agent:** leave out estimates, personal schedules and anything not final.
 3. **Founder:** read and send each one. The agent never sends.
 

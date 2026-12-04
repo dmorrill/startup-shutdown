@@ -15,6 +15,8 @@ If someone (including the founder) is buying the product, code or brand, the sal
 5. **Founder:** sign. The close date is the day payment lands.
 6. **Professional check:** tax forms that may follow an asset sale.
 
+If the founder is the buyer and wants to keep running or using the product, continue with [playbook 13](./13-founder-keeps-the-product.md).
+
 ## Done when
 Payment has landed and the agreement and receipt are in the folder.
 

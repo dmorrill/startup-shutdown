@@ -28,6 +28,7 @@ Every step from every playbook, in order. Copy this into your records issue and 
 
 ## 5. Customers
 - [ ] Dates set: last day, data request deadline, deletion date
+- [ ] Data export and account deletion tested end to end on the founder's own account
 - [ ] Notice sent (paying and non-paying versions)
 - [ ] Refunds issued and checked
 - [ ] Data copies sent
@@ -43,6 +44,7 @@ Every step from every playbook, in order. Copy this into your records issue and 
 
 ## 7. Vendors
 - [ ] Inventory built from statements, receipts, bank debits and a year of history
+- [ ] App store subscriptions on work accounts found, then moved or cancelled
 - [ ] Usage-billed services capped or on free plans; yearly auto-renews turned off
 - [ ] Handoff request sent for others' logins
 - [ ] Each vendor exported and cancelled
@@ -56,7 +58,8 @@ Every step from every playbook, in order. Copy this into your records issue and 
 - [ ] 401(k) ended (**Professional check**)
 - [ ] Benefits ended
 - [ ] State payroll accounts closed
-- [ ] Year-end payroll filings (**Professional check**)
+- [ ] Founder's own employment ended in the payroll tool
+- [ ] Year-end payroll filings (**Professional check**); payroll tool closed only after they are accepted
 
 ## 9. Banking
 - [ ] Funds moved to the paying account
@@ -86,3 +89,11 @@ Every step from every playbook, in order. Copy this into your records issue and 
 - [ ] Records have a home
 - [ ] Insurance after closing checked
 - [ ] Last bank account closed
+
+## 13. Founder keeps the product (if any)
+- [ ] What the founder keeps, and what stays with the company, decided
+- [ ] Purchase closed and payment landed (see section 4)
+- [ ] Smaller service priced; expensive features switched off
+- [ ] Service moved to the founder's own accounts; domains transferred
+- [ ] App transferred, or moved to private beta distribution
+- [ ] Company accounts for each moved service closed
