@@ -30,6 +30,8 @@ It does **not** cover bankruptcy, an assignment for the benefit of creditors, a 
 12. The payment processor is closed, and the bank account is closed last.
 13. Final returns, investor tax forms, state withdrawals and closing the tax ID.
 
+If the founder keeps the product, the move to their own accounts runs alongside steps 3 to 8. See [playbooks/13-founder-keeps-the-product.md](./playbooks/13-founder-keeps-the-product.md).
+
 The full version, with what can run side by side, is in [docs/02-critical-path.md](./docs/02-critical-path.md).
 
 ## How to use it with an agent

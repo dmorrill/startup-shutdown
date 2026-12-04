@@ -31,12 +31,18 @@ Skip this playbook if nobody is keeping the product.
 ### Move it into the founder's accounts
 9. **Agent:** list every account the product runs on and who owns it: hosting, database, domain registrar, DNS, email sending, source control, the app store developer account, error tracking, analytics.
 10. **Founder:** create personal accounts where needed, on the smallest plans that fit the smaller service.
-11. **Build session:** move the service over one piece at a time, testing after each move. Move DNS last, after the new hosting is working.
-12. **Founder:** transfer the domains you want to keep to a registrar account in your own name. Let unused domains lapse rather than paying to renew them.
-13. **Founder:** move the mobile app:
-    - If the app should stay listed, transfer it between developer accounts using the app store's own transfer process. Both accounts must meet the store's requirements, and an organisation account may need a business identity number that a personal account does not.
-    - If only the founder (or a few friends) will use it, take it off the store and distribute it through the store's beta testing service instead. This avoids keeping a public listing, its review obligations and its business requirements.
-14. **Founder:** close the company's own accounts for each service once the move is confirmed, so nothing keeps billing the company.
+11. **Founder:** before you delete any departed person's workspace user, move cloud project ownership and billing contacts to yourself, and map every vendor that person signed in to with that account. Deleting the user first can lock you out.
+12. **Build session:** move the service over one piece at a time, testing after each move. Copy storage buckets rather than moving them, replace the keys in CI secrets, and check that no saved credential in your shell or tools still points at the old or a co-founder's account before you deploy.
+13. **Build session:** stage the public website on your own account at a temporary address and compare it page by page with the live site before you move the domain.
+14. **Founder:** before moving a domain between DNS or registrar accounts, export its settings: every record, redirect and email-routing rule. Keep the mail records. Move DNS last, after the new hosting works. Let unused domains lapse rather than renewing them.
+15. **Founder:** move the mobile app:
+    - If the app should stay listed, transfer it between developer accounts with the app store's own transfer process. Both accounts must meet the store's requirements, and an organisation account may need a business identity number that a personal account does not.
+    - If only you (or a few friends) will use it, take it off sale (on the Apple App Store, untick every country; existing installs and beta builds keep working, and removal can take a day to apply) and use the store's beta testing service instead.
+    - Before an Apple App Store transfer, clear what blocks it: no version in review, beta builds and testers removed, in-app purchases, Sign in with Apple and cloud build settings checked. The receiving account then has a limited time to accept. Check the store's current rules; they change.
+    - Turn off auto-renew on the company's developer membership once the app is moved.
+16. **Build session:** once the public help docs are gone, write the setup steps for any command-line tools or AI connectors you still use into the repo. The help docs were the only place that explained them.
+17. **Founder:** revoke every access token, API key and AI-connector grant except your own.
+18. **Founder:** close the company's own accounts for each service once the move is confirmed, so nothing keeps billing the company.
 
 ## Done when
 The sale has closed and the payment landed, the service (if any) runs entirely on the founder's own accounts, and every company account it used to run on is closed.
@@ -51,4 +57,6 @@ The sale has closed and the payment landed, the service (if any) runs entirely o
 - The plan changed several times, from carrying customers over on a paid plan to a clean break where no customer accounts or data move. Decide this early; every later step (notice, refunds, data, terms) depends on it.
 - The buyer changed from a new company to the founder personally. Settle the buyer before anything is drafted.
 - Keeping the public app listing looked likely to need business paperwork the founder would not have as an individual. Private beta distribution sidesteps that question.
+- A token left in the shell environment would have deployed to a co-founder's account. Check which account every saved credential points at before the first deploy from a new account.
+- The lockout for customers also locked out the founder's own mobile app. Decide how the founder keeps access before the lockout goes on (see [playbook 6](./06-winding-down-the-product.md)).
 - Expensive features were easy to forget because they ran in the background: meeting bots, transcription, automatic emails, CI minutes. Price the smaller service from the real bill, not from memory.

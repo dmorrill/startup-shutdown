@@ -36,11 +36,16 @@ Every step from every playbook, in order. Copy this into your records issue and 
 - [ ] Data deleted, including vendor copies
 
 ## 6. Product
-- [ ] Sign-ups stopped everywhere
+- [ ] Automation and scheduled posts paused; cost table built from real bills
+- [ ] Sign-ups stopped everywhere, and each way in tested
 - [ ] Ads paused
-- [ ] Automatic messages switched off
+- [ ] Automatic messages switched off; security and download emails still on an allowlist
+- [ ] Self-serve download on; lockout switch tested, with an exempt list that fails closed
+- [ ] Terms, help pages and machine-readable summaries updated before the notice
 - [ ] Closing notice live
 - [ ] Apps removed or transferred
+- [ ] Unused tokens, API keys and sign-in grants revoked
+- [ ] Infrastructure taken down only after the deletion has run and been checked
 
 ## 7. Vendors
 - [ ] Inventory built from statements, receipts, bank debits and a year of history

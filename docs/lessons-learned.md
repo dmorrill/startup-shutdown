@@ -38,6 +38,13 @@ General lessons from a real shutdown. Each phase's playbook has its own "What we
 - **The product sends far more automatic emails than you think.** Switching them off is a code change, not just cancelling the email vendor. Keep sign-in and security emails until the very end.
 - **Deleting database rows doesn't delete the data.** List every other copy too: storage buckets, search indexes, email contact lists, error logs and backups.
 - **Before you move or repoint a domain,** check which address the links you've already emailed to users point to.
+- **Test the data export on your own account before the window opens,** then delete your own account the same way a customer would.
+- **Keep the "your download is ready" email working** even when every other message is off, or downloads fail silently.
+- **Test every way to sign up after closing sign-ups.** A switch that only reached a development branch does nothing in production.
+- **Build the lockout with an exempt list that fails closed,** or the founder's own app breaks too.
+- **Build deletion as a held job** with a dry run, a hard-coded keep list and a second session's review. The first version had a hole.
+- **Price the scale-down from the real bills.** The biggest lines were automated code review and the database, not the parts anyone expected.
+- **If the founder keeps the product,** settle the buyer and the clean break early, and move every account before closing the company's. See [playbook 13](../playbooks/13-founder-keeps-the-product.md).
 
 ## Vendors and people
 
@@ -47,6 +54,9 @@ General lessons from a real shutdown. Each phase's playbook has its own "What we
 - **Check whether a cancellation was already sent** before sending another.
 - **Add-ons and extra seats can keep billing** after the main plan is cancelled, and deleting a user does not always stop their seat charge.
 - **Keep the email and document workspace** as the records home, and save a user's mail before deleting them.
+
+- **App store subscriptions on work accounts hide on the card as the app store.** Find and move them before the cards close, or they fail without warning.
+- **When the founder is the last employee,** end their own employment in the payroll tool like anyone else's, and keep the tool open for the year-end W-2s.
 
 ## Records
 
