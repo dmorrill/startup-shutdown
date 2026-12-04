@@ -37,6 +37,7 @@ The product stops taking new users, stops sending messages, tells everyone it is
 16. **Build session:** keep enough capacity while downloads and the deletion job are still running.
 17. **Build session:** delete customer data first ([playbook 5](./05-customers-notice-refunds-and-data.md)), and take down the infrastructure only after the deletion date. The deletion job needs the infrastructure to run and to check its own result.
 18. **Founder:** remove the apps from the app stores, or transfer them ([playbook 13](./13-founder-keeps-the-product.md)).
+    - **Build session:** in the same step, take down every website link that points to an app you removed: download buttons, app store badges, and "get the app" banners. Otherwise they send people to nothing.
 19. **Founder:** revoke every access token, API key and AI-connector grant that is no longer needed. If the product used restricted sign-in permissions with an identity provider, drop them, and revoke the grants users already gave: removing a permission does not cancel existing grants. **Professional check** with the identity provider before you submit the change, if it affects a security review.
 20. **Founder:** approve each change before it goes live, and re-run the end-to-end test after each one.
 
