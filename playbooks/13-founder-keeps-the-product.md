@@ -41,8 +41,18 @@ Skip this playbook if nobody is keeping the product.
     - Before an Apple App Store transfer, clear what blocks it: no version in review, beta builds and testers removed, in-app purchases, Sign in with Apple and cloud build settings checked. The receiving account then has a limited time to accept. Check the store's current rules; they change.
     - Turn off auto-renew on the company's developer membership once the app is moved.
 16. **Build session:** once the public help docs are gone, write the setup steps for any command-line tools or AI connectors you still use into the repo. The help docs were the only place that explained them.
-17. **Founder:** revoke every access token, API key and AI-connector grant except your own.
-18. **Founder:** close the company's own accounts for each service once the move is confirmed, so nothing keeps billing the company.
+17. **Founder:** revoke every access token, API key and AI-connector grant, including your own old ones. Keep only the sign-in on your phone, so the app doesn't sign you out. Then sign in again on purpose to each tool you still use.
+    - **Build session:** your other apps (desktop, command line, AI connectors) each sign in their own way. Check that each one gets through the lockout for you, and only for you. Test it with a second account that must be refused.
+
+### Cut the vendors you no longer need
+18. **Agent:** for each outside service, find what still calls it: transcription, meeting bots, live-update services, ad tracking. Check whether any feature you still use depends on it. Also look for keys left over from a service you already replaced; they often still sit in the settings.
+19. **Build session:** blank that service's keys in the product's settings and redeploy, before the founder cancels the account. Then a forgotten feature fails in your own logs, not with a surprise bill. Leave removing the code for a later cleanup issue.
+20. **Founder:** cancel the vendor account.
+
+### Keep the apps updatable
+21. **Agent:** if you keep a desktop or mobile app, write down what each new version depends on: the machines that build it, the developer membership, and whose account signs it. Builds often sign with one person's login. Move signing to the founder before that person leaves.
+22. **Founder:** before you set CI spending to zero, check which build jobs still need paid hosted machines. A zero limit quietly stops app updates.
+23. **Founder:** close the company's own accounts for each service once the move is confirmed, so nothing keeps billing the company.
 
 ## Done when
 The sale has closed and the payment landed, the service (if any) runs entirely on the founder's own accounts, and every company account it used to run on is closed.
@@ -60,3 +70,9 @@ The sale has closed and the payment landed, the service (if any) runs entirely o
 - A token left in the shell environment would have deployed to a co-founder's account. Check which account every saved credential points at before the first deploy from a new account.
 - The lockout for customers also locked out the founder's own mobile app. Decide how the founder keeps access before the lockout goes on (see [playbook 6](./06-winding-down-the-product.md)).
 - Expensive features were easy to forget because they ran in the background: meeting bots, transcription, automatic emails, CI minutes. Price the smaller service from the real bill, not from memory.
+- The founder's desktop app stayed locked out after the phone app was fixed. It signs in a different way, so it needed its own fix and its own test.
+- The founder couldn't tell whether one AI-connector request was theirs, because the logs didn't record which token made it. Revoking everything, then signing in again on purpose, settled it.
+- The keys for a live-update service replaced months earlier were still in the settings. Look for leftovers like this when you cut vendors.
+- The plan to set CI spending to zero would have stopped the desktop app's updates. Its build still ran on paid hosted machines.
+- The domain's DNS sat in a different account from the one the founder was moving to. Check where each domain lives before you plan the move.
+- A sweep for stray recordings found nothing left to delete. Run the dry run first, and don't assume there is junk.
