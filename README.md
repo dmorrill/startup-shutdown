@@ -59,6 +59,10 @@ Placeholders look like `<COMPANY>`, `<DATE>` and `<AMOUNT>`.
 <!-- One paragraph, written last. No names. -->
 This guide was written during a real shutdown, done by one founder working with AI agents and without outside counsel. The agents were Claude: Claude Duet projects for the conversation, the tasks and the drafts, and Claude Code for changes to the product's code. Claude also wrote this guide from the records as the shutdown went, and kept it current as the process was refined. Each lesson in it cost something to learn. [docs/01-agent-setup.md](./docs/01-agent-setup.md) shows how it was set up and [prompts/claude-setup-examples.md](./prompts/claude-setup-examples.md) has example prompts.
 
+## License
+
+[CC BY 4.0](./LICENSE). Use it, copy it and adapt it for your own shutdown, with credit.
+
 ## Contributing
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md). Playbooks for other entity types, states and countries are especially welcome.

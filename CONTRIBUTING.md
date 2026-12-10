@@ -17,3 +17,7 @@ Contributions are welcome, especially:
 - Tag each step **Agent**, **Founder** or **Professional check**.
 - Never present a step as legal or tax advice.
 - Add a line to [CHANGELOG.md](./CHANGELOG.md).
+
+## License
+
+By contributing, you agree that your contribution is licensed under [CC BY 4.0](./LICENSE), the same as the rest of this guide.
