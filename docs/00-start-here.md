@@ -22,6 +22,8 @@ There are a few ways to close a company. Pick one before anything else. **Profes
 - The customer list and what each customer pays.
 - Any contracts with notice periods or minimum terms.
 
+If you are reading this before you need it, set up the habits in [lessons-learned.md](./lessons-learned.md#set-these-up-long-before-you-shut-down) now. They make every list above easier to gather.
+
 ## Who you will need
 
 - A lawyer (for approvals, the dissolution filing and any asset sale).
