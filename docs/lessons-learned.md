@@ -2,6 +2,15 @@
 
 General lessons from a real shutdown. Each phase's playbook has its own "What went wrong for us" section; the ones here apply across phases.
 
+## Set these up long before you shut down
+
+These are habits a company can start on its first day. Each one made the shutdown faster where we had it, and slower where we didn't.
+
+- **Keep every login in one company password manager,** with shared vaults, not in anyone's head or personal browser. At shutdown you need every account, including ones a co-founder or ex-employee opened, and you need to move the ones you keep into a personal vault before cancelling the company one.
+- **Never delete company email.** Receipts, renewal notices, tax letters and old vendor threads were how we found forgotten subscriptions, proved what was paid, and answered state notices. Archive instead, and save a departing person's mailbox before removing them.
+- **Keep every record in one shared drive** the company owns: board consents, contracts, tax returns, filings, statements and confirmations. Anything in a personal folder or an ex-employee's account had to be chased.
+- **Treat government work as the critical path.** State and federal filings, tax accounts, clearances and notices have fixed deadlines, set forms and slow replies, and you can't speed them up. List every one at the start (every state you registered in, for tax, payroll or as a foreign corporation), start the slowest first, and expect them, not the vendors or the product, to decide when you finish.
+
 ## Timing
 
 - **Investors often want the company finished before December 31,** so they can take the loss in that tax year. About 30 days is realistic for a small company with agents. See [docs/00-start-here.md](./00-start-here.md).
