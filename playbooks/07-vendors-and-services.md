@@ -48,6 +48,15 @@ This is one of the most important playbooks. Every bill that can still arrive af
 17. **Founder:** keep the company's email and document workspace as the home for records. Cut it down to the seats you need.
 18. **Agent:** before any user is deleted, run [checklists/before-deleting-a-workspace-user.md](../checklists/before-deleting-a-workspace-user.md).
 
+### Final bills, refunds and leftovers
+19. **Agent:** for each service billed in arrears, ask it to send the final bill now. If it won't, keep one company card open into January for those charges and pay them from the reserve.
+20. **Agent:** ask for refunds of prepaid balances and unused insurance premium. Let each refund post before you close the card it goes back to. Ask the insurer to confirm in writing that no other policy is still in force.
+21. **Agent:** a plan downgrade usually takes effect at the end of the billing cycle, with one more charge at the old price. Count it in the reserve.
+22. **Founder:** some vendors close an account only by email to their support team. Ask in the same email for your data to be deleted and confirmed in writing. Revoke the API key right away rather than waiting for the reply.
+23. **Agent:** check accounts nobody uses against the books too. Old hosting accounts can still hold running servers. Deleting an analytics account or tag container stops the tracking, but the site keeps loading its script until the code is removed.
+24. **Founder:** before cancelling the company password manager, move the logins you still need into a vault in your personal one. Recover any account whose sign-in goes through a departed person's single sign-on before that sign-on is removed, or it locks.
+25. **Founder:** in the expense tool, export expenses and reports first (receipt images may only be links). Pay the final reimbursements while the bank account is open and funded, then downgrade the plan and expect one last bill. Your own final expense report is paid from the reserve, before the last payout.
+
 ## Done when
 Every row in the inventory is marked cancelled, capped, or kept until a named date, and no usage-billed service can bill after the payout.
 
@@ -63,4 +72,7 @@ Every row in the inventory is marked cancelled, capped, or kept until a named da
 - The accounting tool's card feed had stopped updating weeks earlier, so the books understated what was on the card. Read the vendor list from mail receipts and statements too.
 - Personal subscriptions had crept onto the company cards.
 - Add-ons and extra seats kept billing after the main plan was cancelled.
-- Yearly plans (security reviews, cap table tools, domains) were invisible in a month of statements. Look back a full year.
+- Yearly plans (security reviews, cap table tools, domains, code-signing certificates) were invisible in a month of statements. Look back a full year.
+- Several services bill a month in arrears, so their last charge lands after the account is closed. Keeping one card open into January and planning a final settlement then was simpler than chasing each one.
+- A card-linked autopay for a fee (such as a plan termination fee) fails once the card closes. List autopays before closing cards.
+- Some logins went through a departed person's single sign-on and locked once that person was removed. Recover those early.

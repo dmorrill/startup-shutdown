@@ -54,6 +54,11 @@ Skip this playbook if nobody is keeping the product.
 22. **Founder:** before you set CI spending to zero, check which build jobs still need paid hosted machines. A zero limit quietly stops app updates.
 23. **Founder:** close the company's own accounts for each service once the move is confirmed, so nothing keeps billing the company.
 
+### Size it for one person
+24. **Agent:** run a single-user pass: list everything sized for customers or a team (analytics, ads, marketing email, support, billing, meeting tools, team tools, company-sized monitoring) and cut it.
+25. **Founder:** move what you keep to a personal card and set spending caps. Some providers enforce a hard cap; others only send an alert, so check which. Rotate every key and delete the ones you don't use.
+26. **Build session:** move CI to machines you own, so the hosted CI budget can be zero without stopping app builds.
+
 ## Done when
 The sale has closed and the payment landed, the service (if any) runs entirely on the founder's own accounts, and every company account it used to run on is closed.
 

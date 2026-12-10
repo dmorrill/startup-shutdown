@@ -27,4 +27,6 @@ The "we are closed" email has gone out.
 - A completed-step record for each.
 
 ## What went wrong for us
-<!-- Add lessons here as they come up. -->
+- Many signature envelopes sat unopened for days, most likely in spam. A short personal email naming the envelope's subject line and asking people to check spam got them moving. See [templates/investor-email-sequence.md](../templates/investor-email-sequence.md).
+- We wanted to send the legally required notice to holders who had not signed right away. Holding it and sending it with the final "we are closed" email meant one email instead of two. **Professional check:** confirm the deadline for that notice before you hold it.
+- Once the required majorities had signed, late signatures no longer changed anything. **Professional check:** confirm the thresholds are met, then stop chasing.

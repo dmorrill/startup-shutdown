@@ -60,3 +60,6 @@ No sign-ups are possible, only allowlisted messages go out, the window has close
 - One cut slowed pages from under a second to many seconds. A watch after each change caught it.
 - The logs could not show which token made a request, so data access through a forgotten token could not be ruled out until every unused token was revoked.
 - Before you move or repoint a domain, check which address the links you've already emailed to users point to, so data-copy and notice links keep working.
+- We planned a blog post announcing the closure and replaced it with a splash page on the main site. The page kept a sign-in link for downloads, hid the sign-up and app store links, was switched on by a build setting, and its wording changed from "is shutting down" to "has shut down" once the window closed. One page did the job of a post, a banner and a redirect.
+- Cancelling the paid subscriptions one at a time was slow. Cancel them all at once, effective immediately, with no final invoice and no proration, and add a note to each saying why, so the processor's records explain themselves.
+- Switching off a vendor's keys was quick; removing its code was not. File the code cleanup as separate issues and leave it for later. It does not block the shutdown.

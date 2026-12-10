@@ -41,6 +41,10 @@ Nothing outward happens without your yes: the agent drafts the email, prepares t
 - **Issues were the shared record between them.** A thread handed a production task to the build session as an issue comment that quoted the founder's yes, because a message between two agents is never approval on its own. The yes has to travel with the request.
 - **Log every change of plan in the founder's own words.** The plan changed several times; quoted decisions kept every session working from the same one.
 - **An independent review session** checked the riskiest changes (the lockout and the deletion job) with tests that tried to break them. It caught a real hole.
+- **Name one session as the only one that changes production.** When production work moved to another machine, the founder sent every production change there, so two agents never changed the same settings.
+- **After changing production settings, tell every other active session** what changed and what still works. Otherwise their picture of the system is out of date.
+- **Before archiving a session, have it write what it learned into the guide.** Once archived, its lessons are gone.
+- **Before committing lessons to a public guide, search them for names, addresses, links, amounts and dates.** Remove every hit first.
 - **When two decisions conflict, say so.** "Stop all email" conflicted with "tell customers before each feature goes". The agent raised the conflict instead of quietly picking one.
 
 ### Records

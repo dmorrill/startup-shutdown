@@ -24,6 +24,18 @@ Short drafts. The founder sends every one. Leave out estimates and anything not 
 >
 > <FOUNDER_FIRST_NAME>
 
+## 2a. Check your spam (only to people who have not opened it)
+
+> Subject: <COMPANY>: please check your spam folder
+>
+> Hi <NAME>,
+>
+> The signature request from <E_SIGNATURE_SERVICE> may have landed in spam. Its subject line is "<ENVELOPE_SUBJECT>". Could you take a look?
+>
+> <FOUNDER_FIRST_NAME>
+
+Send this only to people whose envelope shows as unopened. A reminder on the existing envelope resends it without using another envelope from the plan's monthly allowance.
+
 ## 3. Progress update (only when something changes)
 
 > Subject: <COMPANY>: update

@@ -55,7 +55,10 @@ Every step from every playbook, in order. Copy this into your records issue and 
 - [ ] Each vendor exported and cancelled
 - [ ] Cards paid in full early; final bill paid after the cuts
 - [ ] Workspace users deleted only after [the checklist](./before-deleting-a-workspace-user.md)
-- [ ] Saved cards removed; company cards closed
+- [ ] Arrears-billed services asked to bill now; prepaid balances and insurance premium refunded
+- [ ] Logins still needed moved to the founder's personal password manager
+- [ ] Expense tool exported; final reimbursements paid
+- [ ] Saved cards removed; company cards closed (one kept open into January if needed)
 
 ## 8. People and payroll
 - [ ] Last pay date set
@@ -64,6 +67,7 @@ Every step from every playbook, in order. Copy this into your records issue and 
 - [ ] Benefits ended
 - [ ] State payroll accounts closed
 - [ ] Founder's own employment ended in the payroll tool
+- [ ] Written list of filings the payroll tool still makes after closing; state and local tax portals checked
 - [ ] Year-end payroll filings (**Professional check**); payroll tool closed only after they are accepted
 
 ## 9. Banking
@@ -77,6 +81,8 @@ Every step from every playbook, in order. Copy this into your records issue and 
 - [ ] Tax forms collected
 - [ ] Wires sent and confirmed
 - [ ] 1099-DIVs issued (**Professional check**)
+- [ ] Fund administrators sent final documents
+- [ ] Final January settlement of late bills
 - [ ] Reserve released
 
 ## 11. Dissolution
@@ -88,6 +94,7 @@ Every step from every playbook, in order. Copy this into your records issue and 
 - [ ] Other states withdrawn; registered agent ended
 
 ## 12. Final returns and records
+- [ ] E-file software chosen; returns drafted from year-to-date books
 - [ ] Final returns filed (**Professional check**)
 - [ ] Contractor 1099s
 - [ ] Tax ID closed
@@ -101,4 +108,5 @@ Every step from every playbook, in order. Copy this into your records issue and 
 - [ ] Smaller service priced; expensive features switched off
 - [ ] Service moved to the founder's own accounts; domains transferred
 - [ ] App transferred, or moved to private beta distribution
+- [ ] Single-user pass done; spending caps set on the founder's accounts
 - [ ] Company accounts for each moved service closed
