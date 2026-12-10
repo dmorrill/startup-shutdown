@@ -17,6 +17,18 @@ Everyone is paid correctly for the last time, benefit plans end properly, and ev
 8. **Founder:** close the payroll provider account only after the last filings. **Professional check:** withheld payroll taxes that go unpaid can fall on company officers personally, so the provider stays until the year-end filings are accepted.
 9. **Founder:** end the 401(k) before distributions go out, so its fee and final paperwork are known when the reserve is set.
 
+### When the last employee is the founder
+10. **Founder:** in a small company the last person on payroll is often the founder. End your own employment in the payroll tool the same way as anyone else's: record the termination with your last day of work, so the tool stops future payrolls for you and files the right notices.
+11. **Professional check:** how the termination is recorded (for example, whether it counts as voluntary) can matter for state notices and unemployment. Pick the one that is true.
+12. **Founder:** do not close the payroll tool after your own final paycheck. Keep it, usually on its cheapest plan, until the year-end W-2s and the final quarterly filings are filed and accepted, then close it.
+13. **Founder:** if you are taking no severance or wind-down bonus, write that down in the board record, so the final payroll and the distributions are easy to reconcile later.
+
+### Closing the payroll tool before year end
+14. **Founder:** if you close the payroll tool early, get it in writing which filings it still makes after closing: fourth-quarter returns, W-2s, state paid-leave reports and local taxes, and whether it charges for them. Plan to file anything it won't.
+15. **Agent:** list local taxes, such as a city occupational tax. The payroll tool may stop filing them once it is cancelled. Ask the city how to close the account.
+16. **Agent:** check each state's paid-leave and unemployment portal yourself. Tasks the payroll tool calls a "checkup" are reminders, not filings.
+17. **Professional check:** retirement plan: the plan's termination date has to come before the final distributions to participants. Fees keep accruing until participants' money is out, and a fee set to autopay from a company card fails once the card closes.
+
 ## Done when
 Final payroll has run, plans are ended, and every state payroll account is closed.
 
@@ -29,3 +41,6 @@ Final payroll has run, plans are ended, and every state payroll account is close
 - A last pay period that ran past the last day of work caused trouble. Set the last pay date first.
 - States rejected zero-wage filings for payroll accounts in states where nobody worked any more. Close those accounts properly instead of filing zeros.
 - The retirement plan had a termination fee nobody had looked up. Ask for it at the start.
+- The founder was the last employee, so ending their own employment was a step in the payroll tool like anyone else's, and the tool had to stay open afterwards for the year-end W-2s.
+- A state paid-leave program's yearly employee count had never been filed, so the state billed at its top rate. The payroll tool had only sent the employees' share, and monthly interest notices kept arriving. Check every state program's portal early, note any appeal deadline, then pay what is really owed.
+- We closed the payroll tool before year end to stop its fees. That only works once you know exactly which year-end filings it will still make.

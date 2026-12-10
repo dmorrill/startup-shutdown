@@ -28,6 +28,7 @@ Every step from every playbook, in order. Copy this into your records issue and 
 
 ## 5. Customers
 - [ ] Dates set: last day, data request deadline, deletion date
+- [ ] Data export and account deletion tested end to end on the founder's own account
 - [ ] Notice sent (paying and non-paying versions)
 - [ ] Refunds issued and checked
 - [ ] Data copies sent
@@ -35,20 +36,29 @@ Every step from every playbook, in order. Copy this into your records issue and 
 - [ ] Data deleted, including vendor copies
 
 ## 6. Product
-- [ ] Sign-ups stopped everywhere
+- [ ] Automation and scheduled posts paused; cost table built from real bills
+- [ ] Sign-ups stopped everywhere, and each way in tested
 - [ ] Ads paused
-- [ ] Automatic messages switched off
+- [ ] Automatic messages switched off; security and download emails still on an allowlist
+- [ ] Self-serve download on; lockout switch tested, with an exempt list that fails closed
+- [ ] Terms, help pages and machine-readable summaries updated before the notice
 - [ ] Closing notice live
 - [ ] Apps removed or transferred
+- [ ] Unused tokens, API keys and sign-in grants revoked
+- [ ] Infrastructure taken down only after the deletion has run and been checked
 
 ## 7. Vendors
 - [ ] Inventory built from statements, receipts, bank debits and a year of history
+- [ ] App store subscriptions on work accounts found, then moved or cancelled
 - [ ] Usage-billed services capped or on free plans; yearly auto-renews turned off
 - [ ] Handoff request sent for others' logins
 - [ ] Each vendor exported and cancelled
 - [ ] Cards paid in full early; final bill paid after the cuts
 - [ ] Workspace users deleted only after [the checklist](./before-deleting-a-workspace-user.md)
-- [ ] Saved cards removed; company cards closed
+- [ ] Arrears-billed services asked to bill now; prepaid balances and insurance premium refunded
+- [ ] Logins still needed moved to the founder's personal password manager
+- [ ] Expense tool exported; final reimbursements paid
+- [ ] Saved cards removed; company cards closed (one kept open into January if needed)
 
 ## 8. People and payroll
 - [ ] Last pay date set
@@ -56,7 +66,9 @@ Every step from every playbook, in order. Copy this into your records issue and 
 - [ ] 401(k) ended (**Professional check**)
 - [ ] Benefits ended
 - [ ] State payroll accounts closed
-- [ ] Year-end payroll filings (**Professional check**)
+- [ ] Founder's own employment ended in the payroll tool
+- [ ] Written list of filings the payroll tool still makes after closing; state and local tax portals checked
+- [ ] Year-end payroll filings (**Professional check**); payroll tool closed only after they are accepted
 
 ## 9. Banking
 - [ ] Funds moved to the paying account
@@ -69,6 +81,8 @@ Every step from every playbook, in order. Copy this into your records issue and 
 - [ ] Tax forms collected
 - [ ] Wires sent and confirmed
 - [ ] 1099-DIVs issued (**Professional check**)
+- [ ] Fund administrators sent final documents
+- [ ] Final January settlement of late bills
 - [ ] Reserve released
 
 ## 11. Dissolution
@@ -80,9 +94,19 @@ Every step from every playbook, in order. Copy this into your records issue and 
 - [ ] Other states withdrawn; registered agent ended
 
 ## 12. Final returns and records
+- [ ] E-file software chosen; returns drafted from year-to-date books
 - [ ] Final returns filed (**Professional check**)
 - [ ] Contractor 1099s
 - [ ] Tax ID closed
 - [ ] Records have a home
 - [ ] Insurance after closing checked
 - [ ] Last bank account closed
+
+## 13. Founder keeps the product (if any)
+- [ ] What the founder keeps, and what stays with the company, decided
+- [ ] Purchase closed and payment landed (see section 4)
+- [ ] Smaller service priced; expensive features switched off
+- [ ] Service moved to the founder's own accounts; domains transferred
+- [ ] App transferred, or moved to private beta distribution
+- [ ] Single-user pass done; spending caps set on the founder's accounts
+- [ ] Company accounts for each moved service closed

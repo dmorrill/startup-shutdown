@@ -12,7 +12,8 @@ Money sits in one account ready to pay out, nothing is left that can still debit
 3. **Agent:** draft a heads-up to the banker about upcoming wires with [templates/banker-heads-up.md](../templates/banker-heads-up.md). Ask three things: the daily limit for several wires on one day, how wire verification works (an automated check may ask for a debit card the company does not have, so set it up in advance), and whether they need the board resolution.
 4. **Agent:** draw the processor balance to zero, and export customer and payment records **before** customer data is deleted.
 5. **Founder:** close the processor after refunds clear and the balance is zero.
-6. **Founder:** run [checklists/before-closing-the-bank-account.md](../checklists/before-closing-the-bank-account.md), then close other accounts. Close the paying account last.
+6. **Founder:** pay card balances down early. Keep one card open into January for charges billed in arrears, and plan one final settlement from the reserve once they land.
+7. **Founder:** run [checklists/before-closing-the-bank-account.md](../checklists/before-closing-the-bank-account.md), then close other accounts. Close the paying account last.
 
 ## Done when
 Only the paying account remains, and it closes after the last distribution and the last debit.

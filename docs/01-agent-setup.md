@@ -34,6 +34,19 @@ Nothing outward happens without your yes: the agent drafts the email, prepares t
 - **A session for any job that needs your own machine,** such as a state filing in a browser where you are signed in.
 - **How they talk:** the Claude Duet channel writes the brief and, on your word, passes it to the Claude Code session. The Claude Code session reports back when the pull request is ready. You stay the one who approves the merge and the deploy.
 
+### How the work actually split
+
+- **The Claude Duet channel and its threads** took investor, legal, tax, vendor, bookkeeping and email-drafting work, much of it in the founder's own browser and connected accounts.
+- **The Claude Code session** took builds, merges, deploys, production settings, the scale-down, and coordinating any other coding sessions.
+- **Issues were the shared record between them.** A thread handed a production task to the build session as an issue comment that quoted the founder's yes, because a message between two agents is never approval on its own. The yes has to travel with the request.
+- **Log every change of plan in the founder's own words.** The plan changed several times; quoted decisions kept every session working from the same one.
+- **An independent review session** checked the riskiest changes (the lockout and the deletion job) with tests that tried to break them. It caught a real hole.
+- **Name one session as the only one that changes production.** When production work moved to another machine, the founder sent every production change there, so two agents never changed the same settings.
+- **After changing production settings, tell every other active session** what changed and what still works. Otherwise their picture of the system is out of date.
+- **Before archiving a session, have it write what it learned into the guide.** Once archived, its lessons are gone.
+- **Before committing lessons to a public guide, search them for names, addresses, links, amounts and dates.** Remove every hit first.
+- **When two decisions conflict, say so.** "Stop all email" conflicted with "tell customers before each feature goes". The agent raised the conflict instead of quietly picking one.
+
 ### Records
 
 - **A records issue on GitHub** (or a single shared document) gets one comment per completed step: what, when, and the proof.
@@ -62,3 +75,8 @@ Email, calendar, e-signature, payments, payroll, accounting, cloud drive and Git
 - A tool that sends something must never be called twice. When a result is unclear, check before retrying.
 - Parallel threads can end up editing the same document. Name one thread as the owner of each document.
 - The founder's evenings were not desk time. Steps that need a sign-in went on the calendar for desk hours.
+- An automated fleet of coding agents was itself one of the biggest costs. Pause it first (no new work, no merges, no publishing), then retire sessions one at a time, each with a handoff note.
+- A retired session that stayed on the list of running sessions kept getting flagged as gone quiet. Retire properly: delete its schedule, post a retirement note, mark it retired, and log how to restart it. Mark any reason the founder did not state as needing their confirmation.
+- Every session ran on one laptop, which ran low on battery. A monitoring session could not reach the founder's phone and had to ask another session to pass the message on. Don't run everything on one machine, or keep it plugged in.
+- Moving CI to self-hosted machines saved money but made runs much slower, and a job sent to an offline machine waited a day with no fallback. Keep release and hotfix jobs on hosted runners, write down how to undo the move, and turn off frequent scheduled jobs.
+- Some steps stayed with the founder however capable the agents were: app store transfers, identity-provider console changes, card and billing changes, banks (one refused agent access), sign-ins behind two-factor codes, sending each broadcast email, signing filings, restarting physical machines, and any dashboard step that would show every secret on screen.

@@ -1,6 +1,6 @@
 # Investor email sequence
 
-Short drafts. The founder sends every one. Leave out estimates and anything not final.
+Short drafts. The founder sends every one. Leave out estimates and anything not final, and leave out the founder's personal plans (time off, what they do next) unless they choose to share them.
 
 ## 1. The decision
 
@@ -24,6 +24,18 @@ Short drafts. The founder sends every one. Leave out estimates and anything not 
 >
 > <FOUNDER_FIRST_NAME>
 
+## 2a. Check your spam (only to people who have not opened it)
+
+> Subject: <COMPANY>: please check your spam folder
+>
+> Hi <NAME>,
+>
+> The signature request from <E_SIGNATURE_SERVICE> may have landed in spam. Its subject line is "<ENVELOPE_SUBJECT>". Could you take a look?
+>
+> <FOUNDER_FIRST_NAME>
+
+Send this only to people whose envelope shows as unopened. A reminder on the existing envelope resends it without using another envelope from the plan's monthly allowance.
+
 ## 3. Progress update (only when something changes)
 
 > Subject: <COMPANY>: update
@@ -34,7 +46,31 @@ Short drafts. The founder sends every one. Leave out estimates and anything not 
 >
 > <FOUNDER_FIRST_NAME>
 
-## 4. We are closed
+## 4. Tax forms before the distribution
+
+Send this once you know who is being paid, and before any wire goes out.
+
+> Subject: <COMPANY>: a tax form before your distribution
+>
+> Hi <NAME>,
+>
+> Before we can send your share of the final distribution, we need a tax form from you. You will get it as a signature request from <E_SIGNATURE_SERVICE>, already filled in as far as we can. You only need to check it, complete the rest and sign. There is nothing to upload.
+>
+> Please complete it by <FORM_DUE_DATE>. If the money should go to a different entity or account than the one that invested, tell me in your reply.
+>
+> <FOUNDER_FIRST_NAME>
+
+## 5. Distribution sent
+
+> Subject: <COMPANY>: distribution sent
+>
+> Hi <NAME>,
+>
+> Your distribution was sent today by <PAYMENT_METHOD>. Please reply once it arrives. <ANY_RESERVE_LINE>
+>
+> <FOUNDER_FIRST_NAME>
+
+## 6. We are closed
 
 > Subject: <COMPANY>: closed
 >
