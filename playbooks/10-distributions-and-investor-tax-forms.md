@@ -9,7 +9,7 @@ What is left goes to the right people in the right amounts, with the right tax f
 ## Steps
 1. **Professional check:** work out who gets what under the liquidation preference, after debts and a reserve.
 2. **Founder:** email investors first, explaining the distribution and the timeline, before any envelope arrives. Send it to signers and non-signers alike.
-3. **Agent:** collect a W-9 (US) or W-8 (non-US) from every recipient before any wire. Load the IRS W-9 into the e-signature tool as a fillable template, so investors type into it rather than uploading a file. Foreign entities attach their W-8 in the same envelope. Collect wire details in the same envelope. Give it a due date, and write every date as fixed text.
+3. **Agent:** collect a W-9 (US) or W-8 (non-US) from every recipient before any wire. Load the IRS W-9 into the e-signature tool as a fillable template, so investors type into it rather than uploading a file. Foreign entities attach their W-8 in the same envelope. Collect wire details in the same envelope. Give it a due date, and write every date as fixed text. Expect some funds to mail a signed paper packet instead; log it like any other.
 4. **Agent:** run [checklists/before-wiring-money.md](../checklists/before-wiring-money.md) for each wire.
 5. **Founder:** tell the banker, confirm each recipient's wire details by phone at a number you already had, then send the exact amount on the day.
 6. **Agent:** confirm each one arrived.
