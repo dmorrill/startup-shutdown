@@ -7,7 +7,7 @@ This is how the work was organised. Copy what is useful.
 - **One coordinator conversation.** This is where the founder talks. It splits the work into one thread per task and keeps a short memory of decisions and standing rules, in the founder's own words. Prompt: [prompts/coordinator.md](../prompts/coordinator.md).
 - **One task thread per job.** Each starts with a brief that stands on its own: what is wanted, what is already known, what needs a yes, and where records go. Template: [prompts/task-thread-brief.md](../prompts/task-thread-brief.md).
 - **A build session on the founder's computer** for changes to the product's code: stop sign-ups, switch off automatic emails, add a closing notice. Prompt: [prompts/build-session.md](../prompts/build-session.md).
-- **A records issue** (for example on GitHub) with one comment per completed step, so nothing has to be reconstructed later. Template: [templates/completed-step-record.md](../templates/completed-step-record.md).
+- **A records issue** (for example on GitHub) with one comment per completed step and every decision, so nothing has to be reconstructed later and nothing is lost if agent access ends. Template: [templates/completed-step-record.md](../templates/completed-step-record.md).
 - **One cloud folder** as the single source of truth for every draft, signed PDF and export.
 - **A tracker sheet** for who has signed what. Template: [templates/stakeholder-tracker.csv](../templates/stakeholder-tracker.csv).
 - **Calendar blocks** for steps that need the founder at a desk, such as signing in to the bank, payroll or government sites.

@@ -17,6 +17,7 @@ These are habits a company can start on its first day. Each one made the shutdow
 - **Every bill that can arrive after the payout is money you must hold back.** Cancel or cap usage-billed and auto-renewing services early, and the reserve can be small and paid out before year end.
 - **State offices slow down in December.** File the dissolution early in the month.
 - **Expect a final settlement in January.** Services billed in arrears post after December 31. Keep one card open for them and plan the last payout from the reserve after they land.
+- **Assume the dissolution slips into the new year.** Keep a reserve for late bills and plan one final settlement, rather than promising everything closes by December 31.
 - **Final returns can't be filed in December.** Draft them from year-to-date books and pick e-file software before January.
 - **Holidays empty the last two weeks of December.** Do anything that needs a founder at a desk before then.
 
@@ -24,7 +25,8 @@ These are habits a company can start on its first day. Each one made the shutdow
 
 - **Email investors yourself before their signature envelopes arrive.** A surprise envelope reads badly.
 - **Type every date in an envelope as fixed text.** A date that fills in later, or is left blank, can force a resend to everyone.
-- **Put a fillable tax form inside the signature envelope** instead of asking investors to upload one.
+- **Put a fillable tax form inside the signature envelope** instead of asking investors to upload one. Collect wire details in the same envelope.
+- **Expect some funds to mail a signed paper packet anyway,** whatever the envelope offers. Watch the mail and the mailbox service, and log paper forms in the tracker like any other.
 - **Unopened envelopes are often in spam.** A short email naming the subject line fixes it; a reminder resends without using up the envelope allowance.
 - **Settle who the buyer is before drafting a sale agreement** (the founder personally or a new company). Changing it means new copies and new signatures, and every superseded copy has to be voided.
 
@@ -33,6 +35,7 @@ These are habits a company can start on its first day. Each one made the shutdow
 - **Don't share estimated figures outside the company** until everything is final.
 - **Collect investor tax forms (W-9 or W-8) before wiring anything.**
 - **Tell your banker before large outgoing wires,** or they may be held.
+- **Banks may call to confirm each wire before it goes out.** Book those callbacks early, and be reachable at the number the bank has on file on the day the wires go.
 - **Close the bank account last,** after any refund or chargeback can no longer pull money from it.
 - **The largest costs are often forgotten ones:** CI overage, a legacy cloud account, a platform minimum fee.
 - **Pay company cards in full early,** so the reserve is based on real numbers, then take one final bill after the vendor cuts.
@@ -75,3 +78,8 @@ These are habits a company can start on its first day. Each one made the shutdow
 ## Records
 
 - **Write down every completed step the day it happens.** Rebuilding the record later is slow and error prone.
+- **Log every decision in one issue tracker outside the agent tool.** If you lose access to the agent, its chats and memory go with it. The tracker is the single source of truth.
+
+## Working with agents
+
+- **Plan for agent usage limits.** Running out of usage partway through a task stalled steps that had deadlines. Know your plan's limits, keep spare capacity for the busy weeks, and do the deadline-bound steps first.
