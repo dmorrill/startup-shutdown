@@ -60,15 +60,37 @@ Send this once you know who is being paid, and before any wire goes out.
 >
 > <FOUNDER_FIRST_NAME>
 
+## 4a. A quick call to check wire details
+
+Send this when you need to confirm wire details by phone, for example when an envelope hides the account number from you.
+
+> Subject: <COMPANY>: a quick call before your distribution
+>
+> Hi <NAME>,
+>
+> Before I send your distribution, I would like to confirm your wire details by phone. It takes about five minutes. Could you call me at <FOUNDER_PHONE> <WHEN>? Please have your bank details to hand.
+>
+> I will never ask you to change bank details by email.
+>
+> <FOUNDER_FIRST_NAME>
+
 ## 5. Distribution sent
+
+Send only after the bank shows the wire as released, not only sent.
 
 > Subject: <COMPANY>: distribution sent
 >
 > Hi <NAME>,
 >
-> Your distribution was sent today by <PAYMENT_METHOD>. Please reply once it arrives. <ANY_RESERVE_LINE>
+> Your distribution of <AMOUNT> was sent today, <DATE>, by <PAYMENT_METHOD>. The bank's reference number is <REFERENCE>. Please reply once it arrives.
+>
+> <TAX_FORM_LINE> <ANY_RESERVE_LINE>
+>
+> Once the certificate of dissolution is filed, I will send you a copy.
 >
 > <FOUNDER_FIRST_NAME>
+
+For <TAX_FORM_LINE>, say a tax form will come "if one is required" until a professional has checked who gets one.
 
 ## 6. We are closed
 
