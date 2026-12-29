@@ -40,7 +40,8 @@ Final payroll has run, plans are ended, and every state payroll account is close
 ## What went wrong for us
 - A last pay period that ran past the last day of work caused trouble. Set the last pay date first.
 - States rejected zero-wage filings for payroll accounts in states where nobody worked any more. Close those accounts properly instead of filing zeros.
-- The retirement plan had a termination fee nobody had looked up. Ask for it at the start.
+- The retirement plan had a termination fee nobody had looked up. Ask for it at the start. Ending the plan also took weeks (testing, distributions, a final filing), with fees until it was empty.
+- Payroll tax notices, including penalties, arrived weeks after the last payroll, because the payroll provider had filed on a different schedule from the one the state had set. Check each state's filing schedule against the provider's early.
 - The founder was the last employee, so ending their own employment was a step in the payroll tool like anyone else's, and the tool had to stay open afterwards for the year-end W-2s.
 - A state paid-leave program's yearly employee count had never been filed, so the state billed at its top rate. The payroll tool had only sent the employees' share, and monthly interest notices kept arriving. Check every state program's portal early, note any appeal deadline, then pay what is really owed.
 - We closed the payroll tool before year end to stop its fees. That only works once you know exactly which year-end filings it will still make. Its support team confirmed by email that it would file the fourth-quarter returns and W-2s after closing, for a small fee per filing.

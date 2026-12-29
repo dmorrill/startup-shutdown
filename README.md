@@ -32,7 +32,7 @@ It does **not** cover bankruptcy, an assignment for the benefit of creditors, a 
 
 If the founder keeps the product, the move to their own accounts runs alongside steps 3 to 8. See [playbooks/13-founder-keeps-the-product.md](./playbooks/13-founder-keeps-the-product.md).
 
-The full version, with what can run side by side, is in [docs/02-critical-path.md](./docs/02-critical-path.md).
+The full version, with what can run side by side, is in [docs/02-critical-path.md](./docs/02-critical-path.md). Why the last steps take longer than the rest, and what waits on what, is in [docs/03-why-it-takes-longer.md](./docs/03-why-it-takes-longer.md).
 
 ## How to use it with an agent
 
@@ -46,7 +46,7 @@ The full version, with what can run side by side, is in [docs/02-critical-path.m
 
 | Folder | What it holds |
 |---|---|
-| `docs/` | Where to start, how to set up the agents, the order of steps, lessons and a glossary |
+| `docs/` | Where to start, how to set up the agents, the order of steps, why the last steps take longer, lessons and a glossary |
 | `playbooks/` | One file per phase: goal, what comes first, steps, when it is done, what to keep |
 | `prompts/` | Copy-ready prompts for the agents |
 | `templates/` | Outlines and forms with placeholders |
