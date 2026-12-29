@@ -73,13 +73,18 @@ Every step from every playbook, in order. Copy this into your records issue and 
 ## 9. Banking
 - [ ] Funds moved to the paying account
 - [ ] Processor payouts redirected
-- [ ] Banker told
+- [ ] Banker told, with a named contact who still manages the account
+- [ ] Wire limits, the higher-limit login and recipient set-up checked
+- [ ] Wire day cleared
 - [ ] Processor records exported; processor closed
 
 ## 10. Distributions
 - [ ] Amounts calculated (**Professional check**)
 - [ ] Tax forms collected
+- [ ] Wire details checked by phone
+- [ ] Holders missing a form held, on a running list
 - [ ] Wires sent and confirmed
+- [ ] Each holder told after their wire was released
 - [ ] 1099-DIVs issued (**Professional check**)
 - [ ] Fund administrators sent final documents
 - [ ] Final January settlement of late bills

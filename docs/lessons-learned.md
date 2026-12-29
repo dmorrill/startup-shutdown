@@ -8,6 +8,7 @@ These are habits a company can start on its first day. Each one made the shutdow
 
 - **Keep every login in one company password manager,** with shared vaults, not in anyone's head or personal browser. At shutdown you need every account, including ones a co-founder or ex-employee opened, and you need to move the ones you keep into a personal vault before cancelling the company one.
 - **Never delete company email.** Receipts, renewal notices, tax letters and old vendor threads were how we found forgotten subscriptions, proved what was paid, and answered state notices. Archive instead, and save a departing person's mailbox before removing them.
+- **Keep a named contact at your bank** while the balance is still high. When a balance drops, the account can lose its assigned banker, and a heads-up to a former banker reaches nobody.
 - **Keep every record in one shared drive** the company owns: board consents, contracts, tax returns, filings, statements and confirmations. Anything in a personal folder or an ex-employee's account had to be chased.
 - **Treat government work as the critical path.** State and federal filings, tax accounts, clearances and notices have fixed deadlines, set forms and slow replies, and you can't speed them up. List every one at the start (every state you registered in, for tax, payroll or as a foreign corporation), start the slowest first, and expect them, not the vendors or the product, to decide when you finish.
 
@@ -24,6 +25,7 @@ These are habits a company can start on its first day. Each one made the shutdow
 ## Approvals and signing
 
 - **Email investors yourself before their signature envelopes arrive.** A surprise envelope reads badly.
+- **Make sure you can read every field the signer fills in.** An account number stored masked meant confirming every holder's details again by phone.
 - **Type every date in an envelope as fixed text.** A date that fills in later, or is left blank, can force a resend to everyone.
 - **Put a fillable tax form inside the signature envelope** instead of asking investors to upload one. Collect wire details in the same envelope.
 - **Expect some funds to mail a signed paper packet anyway,** whatever the envelope offers. Watch the mail and the mailbox service, and log paper forms in the tracker like any other.
@@ -33,9 +35,14 @@ These are habits a company can start on its first day. Each one made the shutdow
 ## Money
 
 - **Don't share estimated figures outside the company** until everything is final.
-- **Collect investor tax forms (W-9 or W-8) before wiring anything.**
+- **Collect investor tax forms (W-9 or W-8) before wiring anything.** Hold the wire for anyone missing one, and keep a running list.
 - **Tell your banker before large outgoing wires,** or they may be held.
 - **Banks may call to confirm each wire before it goes out.** Book those callbacks early, and be reachable at the number the bank has on file on the day the wires go.
+- **Clear the whole day the wires go out,** and stay near your phone. Expect back and forth with the bank all day.
+- **Ask for the per-wire limit too,** not only the daily limit, and which login has the higher limit. Adding a new recipient may need a code from the bank.
+- **A "wire sent" alert is not proof the wire was released.** The fraud team may still hold it until a call. Confirm to the recipient only once it is released.
+- **Move savings into the sending account before wire day.** A transfer from another bank may need a second approver.
+- **Set up each fund as its own recipient,** and check name and amount before each send when an investor has several similar fund names.
 - **Close the bank account last,** after any refund or chargeback can no longer pull money from it.
 - **The largest costs are often forgotten ones:** CI overage, a legacy cloud account, a platform minimum fee.
 - **Pay company cards in full early,** so the reserve is based on real numbers, then take one final bill after the vendor cuts.
@@ -71,7 +78,7 @@ These are habits a company can start on its first day. Each one made the shutdow
 - **Keep the email and document workspace** as the records home, and save a user's mail before deleting them.
 
 - **App store subscriptions on work accounts hide on the card as the app store.** Find and move them before the cards close, or they fail without warning.
-- **Before closing the payroll tool early,** get in writing which year-end filings it still makes, and check every state and local tax account yourself.
+- **Before closing the payroll tool early,** get in writing which year-end filings it still makes, and check every state and local tax account yourself. An add-on that closes state payroll accounts may cover only some states.
 - **Move the logins you still need into your personal password manager** before cancelling the company one.
 - **When the founder is the last employee,** end their own employment in the payroll tool like anyone else's, and keep the tool open for the year-end W-2s.
 

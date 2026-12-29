@@ -12,3 +12,10 @@
 - [ ] Any copy you could not check (snapshots, laptops, a vendor) is written down.
 - [ ] The infrastructure stays up until the deletion has run and been checked.
 - [ ] The founder has said yes to the deletion.
+
+After the run:
+
+- [ ] What is left has been counted, and the number of failed items is zero or each failure is explained.
+- [ ] Leftovers from shared records (workspace links, logs, public files) are checked and cleared.
+- [ ] Each kept account has been signed in to and works.
+- [ ] Any extra server capacity added for the run has been removed.

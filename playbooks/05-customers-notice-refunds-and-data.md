@@ -25,7 +25,7 @@ Every customer knows when service ends, paying customers get fair refunds, every
     - for file storage: a cap on how much one run deletes, a re-check before each batch, a check of whether versioning is on (versioned storage keeps deleted files), and a listing afterwards that should show nothing left.
 11. **Agent:** have a second, independent session review the job with tests that try to break it, before it runs for real.
 12. **Agent:** before deleting, export the record of who got the notice: address, which message, when it was sent, and whether they unsubscribed. Check the counts match, and stop if they don't. It is your only proof that notice was given, and unsubscribes must still be honoured if the product ever comes back.
-13. **Founder:** run [checklists/before-deleting-customer-data.md](../checklists/before-deleting-customer-data.md), then delete on the announced date.
+13. **Founder:** run [checklists/before-deleting-customer-data.md](../checklists/before-deleting-customer-data.md), then delete on the announced date. Tell anyone using a kept account that it may show errors while the job runs, and give the servers extra capacity for the run, then scale them back down.
 14. **Agent:** update the terms and privacy policy to match, before the notice goes out.
 
 ## Done when
@@ -50,3 +50,5 @@ Refunds have cleared and all customer data, including vendor copies, is deleted.
 - Bounces from the shutdown email came close to the email provider's limit. Clean bounced and long-dormant addresses before any further send.
 - The first draft's refund sentence was false for part of the list. Send a different version to people who were not refunded, and leave test and staff accounts out of every count.
 - Test the export before the window opens, on your own account. An export path that nobody has used for months can be broken, slow, or missing whole kinds of data, and you only find out when a customer asks for their copy.
+- A deletion run that reports success has not necessarily finished. Afterwards, count what is left and how many items failed, and check the leftovers that shared records create (workspace links, logs, public files). Ours needed a second pass and a code fix for those.
+- Kept accounts showed errors during the run, and one briefly saw the shutdown screen meant for deleted accounts. Check kept accounts as soon as the run ends.
