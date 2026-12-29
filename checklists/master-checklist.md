@@ -58,7 +58,7 @@ Every step from every playbook, in order. Copy this into your records issue and 
 - [ ] Arrears-billed services asked to bill now; prepaid balances and insurance premium refunded
 - [ ] Logins still needed moved to the founder's personal password manager
 - [ ] Expense tool exported; final reimbursements paid
-- [ ] Saved cards removed; company cards closed (one kept open into January if needed)
+- [ ] Every service with a company card on file cancelled or moved to another card; company cards closed (one kept open into January if needed, including for state filing fees)
 
 ## 8. People and payroll
 - [ ] Last pay date set
@@ -93,6 +93,7 @@ Every step from every playbook, in order. Copy this into your records issue and 
 ## 11. Dissolution
 - [ ] Annual report and franchise tax current (**Professional check**)
 - [ ] Certificate of dissolution filed (early December if finishing in the year)
+- [ ] Every address the company has used listed, with who runs it and who forwards its mail
 - [ ] New mailing address given to the IRS and states
 - [ ] Form 966 filed (**Professional check**)
 - [ ] Creditors notified (**Professional check**)
@@ -102,6 +103,7 @@ Every step from every playbook, in order. Copy this into your records issue and 
 - [ ] E-file software chosen; returns drafted from year-to-date books
 - [ ] Final returns filed (**Professional check**)
 - [ ] Contractor 1099s
+- [ ] Books exported and checked, then the bookkeeping tool cancelled before its next billing date ([the checklist](./before-cancelling-the-bookkeeping-tool.md))
 - [ ] Tax ID closed
 - [ ] Records have a home
 - [ ] Insurance after closing checked

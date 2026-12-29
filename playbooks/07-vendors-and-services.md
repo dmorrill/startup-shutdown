@@ -42,20 +42,21 @@ This is one of the most important playbooks. Every bill that can still arrive af
 
 ### Close the cards
 15. **Founder:** pay company cards in full early, so the reserve is based on real numbers. Use any card rewards as a statement credit; they usually cannot move to a personal account.
-16. **Founder:** after the last vendor is cut, wait for the final statement, pay it, then remove saved cards from vendors and close the cards.
+16. **Founder:** go through every service that still has a company card on file and either cancel it or move it to the card that will pay for it from now on. Do this before the card closes, because a failed payment can suspend an account you still need.
+17. **Founder:** after the last vendor is cut, wait for the final statement, pay it, then close the cards. Keep one open for state filing fees: some state offices charge the card when they process a filing, which can be weeks after you send it.
 
 ### The email and document workspace
-17. **Founder:** keep the company's email and document workspace as the home for records. Cut it down to the seats you need.
-18. **Agent:** before any user is deleted, run [checklists/before-deleting-a-workspace-user.md](../checklists/before-deleting-a-workspace-user.md).
+18. **Founder:** keep the company's email and document workspace as the home for records. Cut it down to the seats you need.
+19. **Agent:** before any user is deleted, run [checklists/before-deleting-a-workspace-user.md](../checklists/before-deleting-a-workspace-user.md).
 
 ### Final bills, refunds and leftovers
-19. **Agent:** for each service billed in arrears, ask it to send the final bill now. If it won't, keep one company card open into January for those charges and pay them from the reserve.
-20. **Agent:** ask for refunds of prepaid balances and unused insurance premium. Let each refund post before you close the card it goes back to. Ask the insurer to confirm in writing that no other policy is still in force.
-21. **Agent:** a plan downgrade usually takes effect at the end of the billing cycle, with one more charge at the old price. Count it in the reserve.
-22. **Founder:** some vendors close an account only by email to their support team. Ask in the same email for your data to be deleted and confirmed in writing. Revoke the API key right away rather than waiting for the reply.
-23. **Agent:** check accounts nobody uses against the books too. Old hosting accounts can still hold running servers. Deleting an analytics account or tag container stops the tracking, but the site keeps loading its script until the code is removed.
-24. **Founder:** before cancelling the company password manager, move the logins you still need into a vault in your personal one. Recover any account whose sign-in goes through a departed person's single sign-on before that sign-on is removed, or it locks.
-25. **Founder:** in the expense tool, export expenses and reports first (receipt images may only be links). Pay the final reimbursements while the bank account is open and funded, then downgrade the plan and expect one last bill. Your own final expense report is paid from the reserve, before the last payout.
+20. **Agent:** for each service billed in arrears, ask it to send the final bill now. If it won't, keep one company card open into January for those charges and pay them from the reserve.
+21. **Agent:** ask for refunds of prepaid balances and unused insurance premium. Let each refund post before you close the card it goes back to. Ask the insurer to confirm in writing that no other policy is still in force.
+22. **Agent:** a plan downgrade usually takes effect at the end of the billing cycle, with one more charge at the old price. Count it in the reserve.
+23. **Founder:** some vendors close an account only by email to their support team. Ask in the same email for your data to be deleted and confirmed in writing. Revoke the API key right away rather than waiting for the reply.
+24. **Agent:** check accounts nobody uses against the books too. Old hosting accounts can still hold running servers. Deleting an analytics account or tag container stops the tracking, but the site keeps loading its script until the code is removed.
+25. **Founder:** before cancelling the company password manager, move the logins you still need into a vault in your personal one. Recover any account whose sign-in goes through a departed person's single sign-on before that sign-on is removed, or it locks.
+26. **Founder:** in the expense tool, export expenses and reports first (receipt images may only be links). Pay the final reimbursements while the bank account is open and funded, then downgrade the plan and expect one last bill. Your own final expense report is paid from the reserve, before the last payout.
 
 ## Done when
 Every row in the inventory is marked cancelled, capped, or kept until a named date, and no usage-billed service can bill after the payout.

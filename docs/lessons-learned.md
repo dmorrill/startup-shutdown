@@ -81,9 +81,13 @@ These are habits a company can start on its first day. Each one made the shutdow
 - **Before closing the payroll tool early,** get in writing which year-end filings it still makes, and check every state and local tax account yourself. An add-on that closes state payroll accounts may cover only some states.
 - **Move the logins you still need into your personal password manager** before cancelling the company one.
 - **When the founder is the last employee,** end their own employment in the payroll tool like anyone else's, and keep the tool open for the year-end W-2s.
+- **Move or cancel the card on every service before the company card closes.** A failed payment can suspend an account you still need.
 
 ## Records
 
+- **Look up the bookkeeping tool's next billing date before you set a deadline for closing it.** Ours billed a few days before month end. Work back from that date.
+- **A full data export from the bookkeeping tool isn't everything.** Receipts, reconciliation reports and the audit log are separate downloads. Make a trial export early. See [the checklist](../checklists/before-cancelling-the-bookkeeping-tool.md).
+- **List every address the company has used and who runs each one.** The Postal Service can't change the address for a mailbox store. The store has to forward the mail, so set that up before you close the box.
 - **Write down every completed step the day it happens.** Rebuilding the record later is slow and error prone.
 - **Log every decision in one issue tracker outside the agent tool.** If you lose access to the agent, its chats and memory go with it. The tracker is the single source of truth.
 
