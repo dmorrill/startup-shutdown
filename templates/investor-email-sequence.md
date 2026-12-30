@@ -92,6 +92,20 @@ Send only after the bank shows the wire as released, not only sent.
 
 For <TAX_FORM_LINE>, say a tax form will come "if one is required" until a professional has checked who gets one.
 
+## 5a. The last steps are taking longer
+
+Send this when a date you gave can no longer hold, or when holders have heard nothing for a few weeks.
+
+> Subject: <COMPANY>: where things stand
+>
+> Hi <NAME>,
+>
+> A short update. <WHAT_IS_DONE>. Two things are still open: <WHAT_IS_WAITING>. The remaining cash will go out after the final bills are paid, and I will send you a copy of the certificate of dissolution as soon as it arrives.
+>
+> <FOUNDER_FIRST_NAME>
+
+Give no new date unless you control it. Say "after the final bills", not a day.
+
 ## 6. We are closed
 
 > Subject: <COMPANY>: closed

@@ -14,10 +14,13 @@ These are habits a company can start on its first day. Each one made the shutdow
 
 ## Timing
 
-- **Investors often want the company finished before December 31,** so they can take the loss in that tax year. About 30 days is realistic for a small company with agents. See [docs/00-start-here.md](./00-start-here.md).
+- **Investors often want the company finished before December 31,** so they can take the loss in that tax year. About 30 days is realistic for the work a small company with agents controls. See [docs/00-start-here.md](./00-start-here.md).
+- **The tail takes longer than the work.** The state's certificate, bank reviews, the slowest bill and the year end set when you finish. See [docs/03-why-it-takes-longer.md](./03-why-it-takes-longer.md).
+- **Don't promise a date for the last payout.** Say "after the final bills". A moved date means another email to every holder.
 - **Every bill that can arrive after the payout is money you must hold back.** Cancel or cap usage-billed and auto-renewing services early, and the reserve can be small and paid out before year end.
 - **State offices slow down in December.** File the dissolution early in the month.
 - **Expect a final settlement in January.** Services billed in arrears post after December 31. Keep one card open for them and plan the last payout from the reserve after they land.
+- **Fix every address before you file the dissolution.** The stamped certificate and government mail go to the addresses on file.
 - **Assume the dissolution slips into the new year.** Keep a reserve for late bills and plan one final settlement, rather than promising everything closes by December 31.
 - **Final returns can't be filed in December.** Draft them from year-to-date books and pick e-file software before January.
 - **Holidays empty the last two weeks of December.** Do anything that needs a founder at a desk before then.

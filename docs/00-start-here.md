@@ -41,12 +41,12 @@ Investors often ask the founder to finish the shutdown before the end of the cal
 A month used to be a scramble. With agents doing the inventory, drafting, tracking and records, about 30 days from December 1 is realistic for a small company with simple finances. What it takes:
 
 - **Decide in the first few days.** Board and stockholder approval, the investor email and the customer notice all go out in the first week.
-- **Get ahead of every bill that would land after the payout.** Cancel or cap usage-billed and auto-renewing services early (see [playbooks/07-vendors-and-services.md](../playbooks/07-vendors-and-services.md)), so the money held back for late bills can be small and can itself be paid out before December 31.
+- **Get ahead of every bill that would land after the payout.** Cancel or cap usage-billed and auto-renewing services early (see [playbooks/07-vendors-and-services.md](../playbooks/07-vendors-and-services.md)), so the money held back for late bills can be small. Even then, the last payout waits on the slowest bill, so don't promise investors a date for it.
 - **File the dissolution early in December.** State offices slow down at year end, and the certificate has to be accepted before December 31. See [playbooks/11-dissolution-and-state-filings.md](../playbooks/11-dissolution-and-state-filings.md).
 - **Collect investor tax forms in the first two weeks,** so the wires are not waiting on paperwork.
 - **Plan around people being away.** Holidays empty the last two weeks of December. Anything that needs a founder at a desk (a sign-in, a wire, a signature) should be done or set up before then.
 
-[docs/02-critical-path.md](./02-critical-path.md) has a four-week version of the order.
+[docs/02-critical-path.md](./02-critical-path.md) has a four-week version of the order. That covers the work you control. [docs/03-why-it-takes-longer.md](./03-why-it-takes-longer.md) explains the tail that can run past it, and what waits on what.
 
 ## Decide what you are keeping, if anything
 
