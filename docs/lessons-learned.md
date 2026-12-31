@@ -20,6 +20,9 @@ These are habits a company can start on its first day. Each one made the shutdow
 - **Every bill that can arrive after the payout is money you must hold back.** Cancel or cap usage-billed and auto-renewing services early, and the reserve can be small and paid out before year end.
 - **State offices slow down in December.** File the dissolution early in the month.
 - **Expect a final settlement in January.** Services billed in arrears post after December 31. Keep one card open for them and plan the last payout from the reserve after they land.
+- **Mail IRS forms by the Postal Service or a designated private delivery service** near a deadline, and keep the dated receipt. Ground services don't count.
+- **Send stockholders who didn't sign the consent their notice promptly,** and check that any certificate you sign only certifies notices actually sent.
+- **When a promised date slips, send one general update to all holders in Bcc,** with no estimated amounts.
 - **Fix every address before you file the dissolution.** The stamped certificate and government mail go to the addresses on file.
 - **Assume the dissolution slips into the new year.** Keep a reserve for late bills and plan one final settlement, rather than promising everything closes by December 31.
 - **Final returns can't be filed in December.** Draft them from year-to-date books and pick e-file software before January.
@@ -81,6 +84,10 @@ These are habits a company can start on its first day. Each one made the shutdow
 - **Keep the email and document workspace** as the records home, and save a user's mail before deleting them.
 
 - **App store subscriptions on work accounts hide on the card as the app store.** Find and move them before the cards close, or they fail without warning.
+- **Compare each state's withholding schedule with the payroll tool's** before payroll shuts down. A state can move you to a more frequent schedule while the tool keeps paying on the old one.
+- **Check each state's own tax site for failed filings from earlier years** before the final payout.
+- **A state account closing service closes accounts; it doesn't settle past-due tax.** Get its list of accounts and dates, and close what it leaves out.
+- **Check domain renewal dates before closing company cards.**
 - **Before closing the payroll tool early,** get in writing which year-end filings it still makes, and check every state and local tax account yourself. An add-on that closes state payroll accounts may cover only some states.
 - **Move the logins you still need into your personal password manager** before cancelling the company one.
 - **When the founder is the last employee,** end their own employment in the payroll tool like anyone else's, and keep the tool open for the year-end W-2s.
