@@ -57,6 +57,7 @@ This is one of the most important playbooks. Every bill that can still arrive af
 24. **Agent:** check accounts nobody uses against the books too. Old hosting accounts can still hold running servers. Deleting an analytics account or tag container stops the tracking, but the site keeps loading its script until the code is removed.
 25. **Founder:** before cancelling the company password manager, move the logins you still need into a vault in your personal one. Recover any account whose sign-in goes through a departed person's single sign-on before that sign-on is removed, or it locks.
 26. **Founder:** in the expense tool, export expenses and reports first (receipt images may only be links). Pay the final reimbursements while the bank account is open and funded, then downgrade the plan and expect one last bill. Your own final expense report is paid from the reserve, before the last payout.
+27. **Agent:** list every domain with its renewal date. One that renews during the wind-down charges a company card, or lapses if the card is closed. Decide for each: let it lapse, move it to whoever keeps it, or renew it on a card that stays open.
 
 ## Done when
 Every row in the inventory is marked cancelled, capped, or kept until a named date, and no usage-billed service can bill after the payout.

@@ -104,7 +104,7 @@ Send this when a date you gave can no longer hold, or when holders have heard no
 >
 > <FOUNDER_FIRST_NAME>
 
-Give no new date unless you control it. Say "after the final bills", not a day.
+Give no new date unless you control it. Say "after the final bills", not a day. Send one copy to every holder with their addresses in Bcc, and leave out estimated amounts.
 
 ## 6. We are closed
 

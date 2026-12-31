@@ -17,6 +17,7 @@ Every step from every playbook, in order. Copy this into your records issue and 
 
 ## 3. Investor communications
 - [ ] Decision email sent
+- [ ] Notice sent promptly to every stockholder who didn't sign the consent, small common holders included (**Professional check**)
 - [ ] Signature request email sent
 - [ ] "We are closed" email sent
 
@@ -50,6 +51,7 @@ Every step from every playbook, in order. Copy this into your records issue and 
 ## 7. Vendors
 - [ ] Inventory built from statements, receipts, bank debits and a year of history
 - [ ] App store subscriptions on work accounts found, then moved or cancelled
+- [ ] Domain renewal dates listed, and each one decided
 - [ ] Usage-billed services capped or on free plans; yearly auto-renews turned off
 - [ ] Handoff request sent for others' logins
 - [ ] Each vendor exported and cancelled
@@ -67,6 +69,9 @@ Every step from every playbook, in order. Copy this into your records issue and 
 - [ ] Benefits ended
 - [ ] State payroll accounts closed
 - [ ] Founder's own employment ended in the payroll tool
+- [ ] Each state's withholding schedule matches the payroll tool's
+- [ ] Each state's own tax site checked for earlier failed filings
+- [ ] Any closing service's account list and dates checked; what it leaves out closed separately
 - [ ] Written list of filings the payroll tool still makes after closing; state and local tax portals checked
 - [ ] Year-end payroll filings (**Professional check**); payroll tool closed only after they are accepted
 
@@ -95,7 +100,9 @@ Every step from every playbook, in order. Copy this into your records issue and 
 - [ ] Certificate of dissolution filed (early December if finishing in the year)
 - [ ] Every address the company has used listed, with who runs it and who forwards its mail
 - [ ] New mailing address given to the IRS and states
-- [ ] Form 966 filed (**Professional check**)
+- [ ] Form 966 filed by the Postal Service or a designated private delivery service, dated receipt kept (**Professional check**)
+- [ ] State told in writing where to mail the stamped certificate
+- [ ] Certificate copy sent to every holder
 - [ ] Creditors notified (**Professional check**)
 - [ ] Other states withdrawn; registered agent ended
 

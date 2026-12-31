@@ -38,6 +38,8 @@ Every distribution has arrived and the tax forms are issued.
 - Asking investors to upload a tax form slowed everything down. A fillable form inside the envelope did not.
 - Late bills meant the last of the reserve couldn't go out before December 31. Plan for a final settlement in January from the start, and tell investors the reserve may pay out then.
 - **Professional check:** the board consent can approve each holder's amount before each payout, so later payouts (such as the reserve) need only an email reply from each director rather than a new consent.
+- The bank account had two logins with different limits, and a wire sent from one showed only there. A resend from the other became a duplicate that the bank rejected. Reconcile every login against the statement before resending anything.
+- Small wires went out one at a time, each after that holder's phone check, rather than waiting for everyone. That kept one slow holder from holding up the rest.
 - Wire and account numbers came back masked in the signed envelopes, so every holder had to confirm their details again by phone or email. Set up fields the sender can read.
 - Holders asked when they would get the certificate of dissolution. Say it in the confirmation email.
 - A first draft of the confirmation email promised every holder a tax form by a fixed date. Not every holder gets one, so check before promising.
